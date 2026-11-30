@@ -1,0 +1,4027 @@
+{
+  "script": "scripts/tests/visualize_town12_fog.py",
+  "started_at": "2026-11-11 15:03:14",
+  "status": "ok",
+  "args": {
+    "host": "127.0.0.1",
+    "port": 7000,
+    "gpu": 6,
+    "town": "Town12",
+    "route_root": "/home/gpuadmin/Dataset/carla/Town12/Town12/route_5",
+    "frame": null,
+    "output_dir": "visualizations/fog_town12_route5_fixed",
+    "overwrite": false,
+    "inspect_only": false,
+    "settle_ticks": 120,
+    "weather_pre_ticks": 4,
+    "map_load_ticks": 100,
+    "streaming_warmup_ticks": 400,
+    "exposure": "locked",
+    "exposure_ev": 11.0,
+    "grid_scale": 1.0,
+    "skip_order_control": false,
+    "order_control_tolerance": 1.0,
+    "near_m": 40.0,
+    "far_m": 90.0,
+    "min_roi_pixels": 20,
+    "allow_production_port": false,
+    "allow_other_port_collection": false,
+    "reuse_world": false,
+    "load_timeout": 600.0,
+    "tick_timeout": 300.0,
+    "image_timeout": 30.0
+  },
+  "dataset": {
+    "route_root": "/home/gpuadmin/Dataset/carla/Town12/Town12/route_5",
+    "exists": true,
+    "problems": [],
+    "warnings": [],
+    "geometry_root": "/home/gpuadmin/Dataset/carla/Town12/Town12/route_5/geometry",
+    "geometry_complete": true,
+    "world_state_frames": 6920,
+    "logical_actors": 867,
+    "sequence": {
+      "town": "Town12",
+      "collection_mode": "detection_far",
+      "conditions": [
+        "day_clear"
+      ],
+      "geometry_sensors": [
+        "disparity",
+        "semantic",
+        "lidar",
+        "lidar_channel",
+        "radar",
+        "radar_sensor_id"
+      ],
+      "geometry_source_condition": "day_clear",
+      "geometry_replay_version": 1
+    },
+    "rgb_left": {
+      "width": 1024,
+      "height": 768,
+      "fov_deg": 60.0
+    },
+    "modalities": {
+      "labels": 6920,
+      "semantic": 6920,
+      "disparity": 6920
+    },
+    "conditions": {
+      "day_clear": {
+        "rgb_left_frames": 6920,
+        "complete": true,
+        "weather": null
+      },
+      "day_fog": {
+        "rgb_left_frames": 2000,
+        "complete": false
+      },
+      "day_rain": {
+        "rgb_left_frames": 2000,
+        "complete": false
+      },
+      "night_clear": {
+        "rgb_left_frames": 2000,
+        "complete": false
+      },
+      "night_fog": {
+        "rgb_left_frames": 2000,
+        "complete": false
+      },
+      "night_rain": {
+        "rgb_left_frames": 2000,
+        "complete": false
+      }
+    },
+    "frames_with_far_vehicles": 6920,
+    "best_frames": [
+      {
+        "frame": 6338,
+        "vehicles": 10,
+        "visible_area_px": 7195,
+        "distances_m": [
+          42.5,
+          45.8,
+          55.4,
+          60.4,
+          61.8,
+          76.1,
+          76.9,
+          79.3,
+          79.8,
+          82.8
+        ]
+      },
+      {
+        "frame": 6337,
+        "vehicles": 10,
+        "visible_area_px": 7159,
+        "distances_m": [
+          42.5,
+          45.7,
+          55.4,
+          60.4,
+          61.8,
+          76.1,
+          76.9,
+          79.3,
+          79.8,
+          82.9
+        ]
+      },
+      {
+        "frame": 6336,
+        "vehicles": 10,
+        "visible_area_px": 7154,
+        "distances_m": [
+          42.5,
+          45.7,
+          55.4,
+          60.3,
+          61.8,
+          76.1,
+          77.0,
+          79.3,
+          79.8,
+          82.9
+        ]
+      },
+      {
+        "frame": 6339,
+        "vehicles": 10,
+        "visible_area_px": 7112,
+        "distances_m": [
+          42.5,
+          45.8,
+          55.4,
+          60.4,
+          61.8,
+          76.1,
+          76.9,
+          79.3,
+          79.9,
+          82.9
+        ]
+      },
+      {
+        "frame": 6340,
+        "vehicles": 10,
+        "visible_area_px": 7073,
+        "distances_m": [
+          42.5,
+          45.9,
+          55.4,
+          60.5,
+          61.8,
+          76.2,
+          77.0,
+          79.3,
+          79.9,
+          82.9
+        ]
+      },
+      {
+        "frame": 6342,
+        "vehicles": 10,
+        "visible_area_px": 7065,
+        "distances_m": [
+          42.5,
+          45.9,
+          55.4,
+          60.5,
+          61.8,
+          76.2,
+          76.9,
+          79.3,
+          80.0,
+          82.8
+        ]
+      },
+      {
+        "frame": 6341,
+        "vehicles": 10,
+        "visible_area_px": 7036,
+        "distances_m": [
+          42.5,
+          45.9,
+          55.4,
+          60.5,
+          61.8,
+          76.2,
+          77.0,
+          79.3,
+          80.0,
+          82.9
+        ]
+      },
+      {
+        "frame": 6343,
+        "vehicles": 10,
+        "visible_area_px": 7027,
+        "distances_m": [
+          42.5,
+          46.0,
+          55.4,
+          60.6,
+          61.8,
+          76.2,
+          76.9,
+          79.3,
+          80.0,
+          82.8
+        ]
+      },
+      {
+        "frame": 6344,
+        "vehicles": 10,
+        "visible_area_px": 7007,
+        "distances_m": [
+          42.5,
+          46.0,
+          55.4,
+          60.6,
+          61.8,
+          76.2,
+          76.9,
+          79.3,
+          80.1,
+          82.8
+        ]
+      },
+      {
+        "frame": 6345,
+        "vehicles": 10,
+        "visible_area_px": 6997,
+        "distances_m": [
+          42.5,
+          46.1,
+          55.4,
+          60.7,
+          61.8,
+          76.3,
+          77.0,
+          79.3,
+          80.1,
+          82.9
+        ]
+      }
+    ]
+  },
+  "frame": {
+    "id": 6338,
+    "source": "auto_max_far_vehicles",
+    "carla_frame": 18056,
+    "timestamp": 919.0117507688701,
+    "actors": 10,
+    "ego_transform": {
+      "x": 4119.53125,
+      "y": 3337.81640625,
+      "z": 370.14593505859375,
+      "roll": 0.16796894371509552,
+      "pitch": 0.41036456823349,
+      "yaw": 62.87016677856445
+    }
+  },
+  "warnings": [],
+  "carla": {
+    "server": "0.9.15",
+    "client": "0.9.15"
+  },
+  "experiment": {
+    "world_reloaded": true,
+    "common_weather": {
+      "sun_altitude_angle": 45.0,
+      "sun_azimuth_angle": 0.0,
+      "fog_falloff": 0.1,
+      "rayleigh_scattering_scale": 0.0331,
+      "precipitation": 0.0,
+      "precipitation_deposits": 0.0,
+      "wetness": 0.0,
+      "wind_intensity": 0.0
+    },
+    "fixed_delta_seconds": 0.05,
+    "record_stride_ticks": 2,
+    "sensor_tick": 0.1,
+    "exposure": "locked",
+    "exposure_overrides": {
+      "exposure_mode": "histogram",
+      "exposure_min_bright": "11.0",
+      "exposure_max_bright": "11.0"
+    },
+    "camera_isolation": "new RGB actor per case",
+    "walker_motion": "velocities zeroed so walking animation does not advance"
+  },
+  "cases": [
+    {
+      "id": "A",
+      "requested_weather": {
+        "sun_altitude_angle": 45.0,
+        "sun_azimuth_angle": 0.0,
+        "fog_falloff": 0.1,
+        "rayleigh_scattering_scale": 0.0331,
+        "precipitation": 0.0,
+        "precipitation_deposits": 0.0,
+        "wetness": 0.0,
+        "wind_intensity": 0.0,
+        "cloudiness": 80.0,
+        "fog_density": 25.0,
+        "fog_distance": 10.0,
+        "scattering_intensity": 0.0,
+        "mie_scattering_scale": 0.0
+      },
+      "weather_read_back": {
+        "fog_falloff": 0.10000000149011612,
+        "precipitation": 0.0,
+        "precipitation_deposits": 0.0,
+        "rayleigh_scattering_scale": 0.03310000151395798,
+        "sun_altitude_angle": 45.0,
+        "sun_azimuth_angle": 0.0,
+        "wetness": 0.0,
+        "wind_intensity": 0.0,
+        "cloudiness": 80.0,
+        "fog_density": 25.0,
+        "fog_distance": 10.0,
+        "scattering_intensity": 0.0,
+        "mie_scattering_scale": 0.0
+      },
+      "weather_mismatch": null,
+      "world_frame": 1517,
+      "sensor_frame": 1517,
+      "frame_matched": true,
+      "image_size": [
+        1024,
+        768
+      ],
+      "settle_ticks": 120,
+      "capture_tick_offset": 2,
+      "total_ticks_from_camera_spawn": 122,
+      "renders_before_capture": 60,
+      "settle": {
+        "renders": 60,
+        "last_window_luma_range": 0.011000000000002785,
+        "stable": true
+      },
+      "settle_luma": [
+        64.493,
+        64.534,
+        64.577,
+        64.382,
+        64.221,
+        64.112,
+        64.043,
+        63.981,
+        63.958,
+        63.918,
+        63.897,
+        63.754,
+        63.697,
+        63.656,
+        63.621,
+        63.614,
+        63.605,
+        63.583,
+        63.584,
+        63.577,
+        63.59,
+        63.583,
+        63.604,
+        63.606,
+        63.614,
+        63.595,
+        63.603,
+        63.613,
+        63.616,
+        63.637,
+        63.642,
+        63.644,
+        63.635,
+        63.639,
+        63.647,
+        63.64,
+        63.67,
+        63.67,
+        63.676,
+        63.664,
+        63.679,
+        63.673,
+        63.668,
+        63.682,
+        63.698,
+        63.693,
+        63.68,
+        63.687,
+        63.693,
+        63.682,
+        63.699,
+        63.697,
+        63.709,
+        63.69,
+        63.7,
+        63.703,
+        63.696,
+        63.704,
+        63.707,
+        63.699
+      ],
+      "capture_mean_luma": 63.698,
+      "saturation": {
+        "white_ge_250": 0.0,
+        "black_le_5": 0.001132965087890625
+      },
+      "camera_attributes": {
+        "chromatic_aberration_intensity": "0.0",
+        "tint": "0.0",
+        "shoulder": "0.26",
+        "toe": "0.55",
+        "white_clip": "0.04",
+        "slope": "0.88",
+        "blur_radius": "0.0",
+        "blur_amount": "1.0",
+        "blade_count": "5",
+        "exposure_speed_down": "1.0",
+        "min_fstop": "1.2",
+        "exposure_speed_up": "3.0",
+        "exposure_max_bright": "11.0",
+        "motion_blur_min_object_screen_size": "0.1",
+        "bloom_intensity": "0.675",
+        "lens_flare_intensity": "0.1",
+        "black_clip": "0.0",
+        "motion_blur_max_distortion": "0.35",
+        "focal_distance": "1000.0",
+        "motion_blur_intensity": "0.45",
+        "temp": "6500.0",
+        "gamma": "2.2",
+        "enable_postprocess_effects": "true",
+        "iso": "100.0",
+        "shutter_speed": "200.0",
+        "exposure_compensation": "0.0",
+        "exposure_mode": "histogram",
+        "calibration_constant": "16.0",
+        "lens_y_size": "0.08",
+        "lens_x_size": "0.08",
+        "lens_kcube": "0.0",
+        "lens_k": "-1.0",
+        "lens_circle_multiplier": "0.0",
+        "fstop": "1.4",
+        "fov": "60.0",
+        "image_size_y": "768",
+        "chromatic_aberration_offset": "0.0",
+        "lens_circle_falloff": "5.0",
+        "image_size_x": "1024",
+        "sensor_tick": "0.1",
+        "ros_name": "sensor.camera.rgb",
+        "exposure_min_bright": "11.0",
+        "role_name": "front"
+      },
+      "scene": {
+        "snapshot_frame": 1517,
+        "ego": {
+          "x": 4119.53125,
+          "y": 3337.816162109375,
+          "z": 370.14593505859375,
+          "roll": 0.16796892881393433,
+          "pitch": 0.4103577435016632,
+          "yaw": 62.870201110839844
+        },
+        "camera": {
+          "x": 4120.54345703125,
+          "y": 3339.535888671875,
+          "z": 371.2605895996094,
+          "roll": 0.16796892881393433,
+          "pitch": 0.4103577435016632,
+          "yaw": 62.870201110839844
+        },
+        "actors": {
+          "799": {
+            "actor_id": 3696,
+            "type_id": "vehicle.volkswagen.t2_2021",
+            "attributes": {
+              "color": "0,33,5"
+            },
+            "transform": {
+              "x": 4145.17529296875,
+              "y": 3410.2109375,
+              "z": 370.5733642578125,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 72.87757110595703
+            }
+          },
+          "800": {
+            "actor_id": 3697,
+            "type_id": "vehicle.jeep.wrangler_rubicon",
+            "attributes": {
+              "color": "16,44,21"
+            },
+            "transform": {
+              "x": 4127.20654296875,
+              "y": 3417.27001953125,
+              "z": 370.6058044433594,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 93.99932098388672
+            }
+          },
+          "801": {
+            "actor_id": 3698,
+            "type_id": "vehicle.dodge.charger_2020",
+            "attributes": {
+              "color": "0,0,0"
+            },
+            "transform": {
+              "x": 4149.17919921875,
+              "y": 3411.33642578125,
+              "z": 370.5870361328125,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 73.16648864746094
+            }
+          },
+          "802": {
+            "actor_id": 3699,
+            "type_id": "vehicle.volkswagen.t2",
+            "attributes": {
+              "color": "73,12,12"
+            },
+            "transform": {
+              "x": 4146.953125,
+              "y": 3393.143310546875,
+              "z": 370.4759826660156,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 70.86968231201172
+            }
+          },
+          "803": {
+            "actor_id": 3700,
+            "type_id": "vehicle.seat.leon",
+            "attributes": {
+              "color": "42,61,214"
+            },
+            "transform": {
+              "x": 4141.634765625,
+              "y": 3388.615478515625,
+              "z": 370.4328918457031,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 70.09811401367188
+            }
+          },
+          "804": {
+            "actor_id": 3701,
+            "type_id": "vehicle.mini.cooper_s_2021",
+            "attributes": {
+              "color": "215,88,0"
+            },
+            "transform": {
+              "x": 4127.591796875,
+              "y": 3397.679931640625,
+              "z": 370.4772644042969,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 88.2505874633789
+            }
+          },
+          "805": {
+            "actor_id": 3702,
+            "type_id": "vehicle.jeep.wrangler_rubicon",
+            "attributes": {
+              "color": "168,0,27"
+            },
+            "transform": {
+              "x": 4123.91552734375,
+              "y": 3413.76611328125,
+              "z": 370.58746337890625,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 93.02413940429688
+            }
+          },
+          "806": {
+            "actor_id": 3703,
+            "type_id": "vehicle.nissan.micra",
+            "attributes": {
+              "color": "28,0,46"
+            },
+            "transform": {
+              "x": 4126.68310546875,
+              "y": 3383.02001953125,
+              "z": 370.35845947265625,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 85.70226287841797
+            }
+          },
+          "807": {
+            "actor_id": 3704,
+            "type_id": "vehicle.audi.a2",
+            "attributes": {
+              "color": "0,39,105"
+            },
+            "transform": {
+              "x": 4140.17919921875,
+              "y": 3374.89892578125,
+              "z": 370.35260009765625,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 68.39485168457031
+            }
+          },
+          "808": {
+            "actor_id": 3705,
+            "type_id": "vehicle.carlamotors.european_hgv",
+            "attributes": {
+              "color": "28,28,28"
+            },
+            "transform": {
+              "x": 4153.43603515625,
+              "y": 3413.3603515625,
+              "z": 370.6053161621094,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 73.56958770751953
+            }
+          }
+        }
+      },
+      "image": "A_baseline.png",
+      "vehicle_contrast": {
+        "objects": [
+          {
+            "logical_id": 808,
+            "distance_m": 82.84,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              537,
+              357,
+              581,
+              398
+            ],
+            "object_pixels": 902,
+            "background_pixels": 4694,
+            "object_luma": 64.533,
+            "background_luma": 89.203,
+            "object_luma_std": 16.144,
+            "weber_contrast": -0.27656,
+            "michelson_contrast": 0.16047
+          },
+          {
+            "logical_id": 807,
+            "distance_m": 42.46,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              456,
+              375,
+              507,
+              412
+            ],
+            "object_pixels": 1146,
+            "background_pixels": 6366,
+            "object_luma": 78.805,
+            "background_luma": 90.596,
+            "object_luma_std": 31.165,
+            "weber_contrast": -0.13016,
+            "michelson_contrast": 0.06961
+          },
+          {
+            "logical_id": 806,
+            "distance_m": 45.78,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              794,
+              375,
+              842,
+              409
+            ],
+            "object_pixels": 1119,
+            "background_pixels": 5774,
+            "object_luma": 65.407,
+            "background_luma": 85.132,
+            "object_luma_std": 36.218,
+            "weber_contrast": -0.23169,
+            "michelson_contrast": 0.13102
+          },
+          {
+            "logical_id": 805,
+            "distance_m": 76.09,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              899,
+              372,
+              933,
+              399
+            ],
+            "object_pixels": 321,
+            "background_pixels": 3123,
+            "object_luma": 42.663,
+            "background_luma": 80.602,
+            "object_luma_std": 17.749,
+            "weber_contrast": -0.4707,
+            "michelson_contrast": 0.30779
+          },
+          {
+            "logical_id": 804,
+            "distance_m": 60.39,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              816,
+              372,
+              860,
+              403
+            ],
+            "object_pixels": 488,
+            "background_pixels": 4330,
+            "object_luma": 97.421,
+            "background_luma": 79.281,
+            "object_luma_std": 32.322,
+            "weber_contrast": 0.22881,
+            "michelson_contrast": 0.10266
+          },
+          {
+            "logical_id": 803,
+            "distance_m": 55.41,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              554,
+              378,
+              589,
+              405
+            ],
+            "object_pixels": 568,
+            "background_pixels": 2166,
+            "object_luma": 64.657,
+            "background_luma": 98.178,
+            "object_luma_std": 30.247,
+            "weber_contrast": -0.34143,
+            "michelson_contrast": 0.20586
+          },
+          {
+            "logical_id": 802,
+            "distance_m": 61.77,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              505,
+              370,
+              545,
+              403
+            ],
+            "object_pixels": 783,
+            "background_pixels": 3339,
+            "object_luma": 117.117,
+            "background_luma": 92.166,
+            "object_luma_std": 58.474,
+            "weber_contrast": 0.27072,
+            "michelson_contrast": 0.11922
+          },
+          {
+            "logical_id": 801,
+            "distance_m": 79.28,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              581,
+              379,
+              609,
+              399
+            ],
+            "object_pixels": 289,
+            "background_pixels": 1616,
+            "object_luma": 67.667,
+            "background_luma": 93.76,
+            "object_luma_std": 32.055,
+            "weber_contrast": -0.27829,
+            "michelson_contrast": 0.16164
+          },
+          {
+            "logical_id": 800,
+            "distance_m": 79.84,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              857,
+              373,
+              891,
+              398
+            ],
+            "object_pixels": 534,
+            "background_pixels": 2666,
+            "object_luma": 43.247,
+            "background_luma": 77.229,
+            "object_luma_std": 15.954,
+            "weber_contrast": -0.44002,
+            "michelson_contrast": 0.28207
+          },
+          {
+            "logical_id": 799,
+            "distance_m": 76.93,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              623,
+              373,
+              647,
+              399
+            ],
+            "object_pixels": 406,
+            "background_pixels": 1976,
+            "object_luma": 71.961,
+            "background_luma": 90.208,
+            "object_luma_std": 32.053,
+            "weber_contrast": -0.20228,
+            "michelson_contrast": 0.11252
+          }
+        ],
+        "summary": {
+          "all": {
+            "objects": 10,
+            "mean_abs_weber": 0.28707,
+            "mean_michelson": 0.16529
+          },
+          "40-60m": {
+            "objects": 3,
+            "mean_abs_weber": 0.23443,
+            "mean_michelson": 0.1355
+          },
+          "60-75m": {
+            "objects": 2,
+            "mean_abs_weber": 0.24977,
+            "mean_michelson": 0.11094
+          },
+          "75-90m": {
+            "objects": 5,
+            "mean_abs_weber": 0.33357,
+            "mean_michelson": 0.2049
+          }
+        },
+        "michelson_ratio_vs_first": 1.0
+      }
+    },
+    {
+      "id": "B",
+      "requested_weather": {
+        "sun_altitude_angle": 45.0,
+        "sun_azimuth_angle": 0.0,
+        "fog_falloff": 0.1,
+        "rayleigh_scattering_scale": 0.0331,
+        "precipitation": 0.0,
+        "precipitation_deposits": 0.0,
+        "wetness": 0.0,
+        "wind_intensity": 0.0,
+        "cloudiness": 80.0,
+        "fog_density": 25.0,
+        "fog_distance": 10.0,
+        "scattering_intensity": 1.0,
+        "mie_scattering_scale": 0.03
+      },
+      "weather_read_back": {
+        "fog_falloff": 0.10000000149011612,
+        "precipitation": 0.0,
+        "precipitation_deposits": 0.0,
+        "rayleigh_scattering_scale": 0.03310000151395798,
+        "sun_altitude_angle": 45.0,
+        "sun_azimuth_angle": 0.0,
+        "wetness": 0.0,
+        "wind_intensity": 0.0,
+        "cloudiness": 80.0,
+        "fog_density": 25.0,
+        "fog_distance": 10.0,
+        "scattering_intensity": 1.0,
+        "mie_scattering_scale": 0.029999999329447746
+      },
+      "weather_mismatch": null,
+      "world_frame": 1645,
+      "sensor_frame": 1645,
+      "frame_matched": true,
+      "image_size": [
+        1024,
+        768
+      ],
+      "settle_ticks": 120,
+      "capture_tick_offset": 2,
+      "total_ticks_from_camera_spawn": 122,
+      "renders_before_capture": 60,
+      "settle": {
+        "renders": 60,
+        "last_window_luma_range": 0.012000000000000455,
+        "stable": true
+      },
+      "settle_luma": [
+        63.814,
+        63.945,
+        64.037,
+        63.867,
+        63.925,
+        63.979,
+        64.009,
+        64.063,
+        64.102,
+        64.126,
+        64.167,
+        64.185,
+        64.22,
+        64.252,
+        64.261,
+        64.295,
+        64.307,
+        64.32,
+        64.334,
+        64.341,
+        64.37,
+        64.375,
+        64.393,
+        64.404,
+        64.412,
+        64.403,
+        64.418,
+        64.422,
+        64.435,
+        64.453,
+        64.452,
+        64.46,
+        64.463,
+        64.458,
+        64.462,
+        64.462,
+        64.488,
+        64.486,
+        64.495,
+        64.488,
+        64.496,
+        64.489,
+        64.49,
+        64.498,
+        64.516,
+        64.514,
+        64.507,
+        64.514,
+        64.514,
+        64.505,
+        64.517,
+        64.521,
+        64.528,
+        64.527,
+        64.521,
+        64.523,
+        64.523,
+        64.521,
+        64.533,
+        64.533
+      ],
+      "capture_mean_luma": 64.536,
+      "saturation": {
+        "white_ge_250": 0.0,
+        "black_le_5": 0.0009333292643229166
+      },
+      "camera_attributes": {
+        "chromatic_aberration_intensity": "0.0",
+        "tint": "0.0",
+        "shoulder": "0.26",
+        "toe": "0.55",
+        "white_clip": "0.04",
+        "slope": "0.88",
+        "blur_radius": "0.0",
+        "blur_amount": "1.0",
+        "blade_count": "5",
+        "exposure_speed_down": "1.0",
+        "min_fstop": "1.2",
+        "exposure_speed_up": "3.0",
+        "exposure_max_bright": "11.0",
+        "motion_blur_min_object_screen_size": "0.1",
+        "bloom_intensity": "0.675",
+        "lens_flare_intensity": "0.1",
+        "black_clip": "0.0",
+        "motion_blur_max_distortion": "0.35",
+        "focal_distance": "1000.0",
+        "motion_blur_intensity": "0.45",
+        "temp": "6500.0",
+        "gamma": "2.2",
+        "enable_postprocess_effects": "true",
+        "iso": "100.0",
+        "shutter_speed": "200.0",
+        "exposure_compensation": "0.0",
+        "exposure_mode": "histogram",
+        "calibration_constant": "16.0",
+        "lens_y_size": "0.08",
+        "lens_x_size": "0.08",
+        "lens_kcube": "0.0",
+        "lens_k": "-1.0",
+        "lens_circle_multiplier": "0.0",
+        "fstop": "1.4",
+        "fov": "60.0",
+        "image_size_y": "768",
+        "chromatic_aberration_offset": "0.0",
+        "lens_circle_falloff": "5.0",
+        "image_size_x": "1024",
+        "sensor_tick": "0.1",
+        "ros_name": "sensor.camera.rgb",
+        "exposure_min_bright": "11.0",
+        "role_name": "front"
+      },
+      "scene": {
+        "snapshot_frame": 1645,
+        "ego": {
+          "x": 4119.53125,
+          "y": 3337.816162109375,
+          "z": 370.14593505859375,
+          "roll": 0.16796892881393433,
+          "pitch": 0.4103577435016632,
+          "yaw": 62.870201110839844
+        },
+        "camera": {
+          "x": 4120.54345703125,
+          "y": 3339.535888671875,
+          "z": 371.2605895996094,
+          "roll": 0.16796892881393433,
+          "pitch": 0.4103577435016632,
+          "yaw": 62.870201110839844
+        },
+        "actors": {
+          "799": {
+            "actor_id": 3696,
+            "type_id": "vehicle.volkswagen.t2_2021",
+            "attributes": {
+              "color": "0,33,5"
+            },
+            "transform": {
+              "x": 4145.17529296875,
+              "y": 3410.2109375,
+              "z": 370.5733642578125,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 72.87757110595703
+            }
+          },
+          "800": {
+            "actor_id": 3697,
+            "type_id": "vehicle.jeep.wrangler_rubicon",
+            "attributes": {
+              "color": "16,44,21"
+            },
+            "transform": {
+              "x": 4127.20654296875,
+              "y": 3417.27001953125,
+              "z": 370.6058044433594,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 93.99932098388672
+            }
+          },
+          "801": {
+            "actor_id": 3698,
+            "type_id": "vehicle.dodge.charger_2020",
+            "attributes": {
+              "color": "0,0,0"
+            },
+            "transform": {
+              "x": 4149.17919921875,
+              "y": 3411.33642578125,
+              "z": 370.5870361328125,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 73.16648864746094
+            }
+          },
+          "802": {
+            "actor_id": 3699,
+            "type_id": "vehicle.volkswagen.t2",
+            "attributes": {
+              "color": "73,12,12"
+            },
+            "transform": {
+              "x": 4146.953125,
+              "y": 3393.143310546875,
+              "z": 370.4759826660156,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 70.86968231201172
+            }
+          },
+          "803": {
+            "actor_id": 3700,
+            "type_id": "vehicle.seat.leon",
+            "attributes": {
+              "color": "42,61,214"
+            },
+            "transform": {
+              "x": 4141.634765625,
+              "y": 3388.615478515625,
+              "z": 370.4328918457031,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 70.09811401367188
+            }
+          },
+          "804": {
+            "actor_id": 3701,
+            "type_id": "vehicle.mini.cooper_s_2021",
+            "attributes": {
+              "color": "215,88,0"
+            },
+            "transform": {
+              "x": 4127.591796875,
+              "y": 3397.679931640625,
+              "z": 370.4772644042969,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 88.2505874633789
+            }
+          },
+          "805": {
+            "actor_id": 3702,
+            "type_id": "vehicle.jeep.wrangler_rubicon",
+            "attributes": {
+              "color": "168,0,27"
+            },
+            "transform": {
+              "x": 4123.91552734375,
+              "y": 3413.76611328125,
+              "z": 370.58746337890625,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 93.02413940429688
+            }
+          },
+          "806": {
+            "actor_id": 3703,
+            "type_id": "vehicle.nissan.micra",
+            "attributes": {
+              "color": "28,0,46"
+            },
+            "transform": {
+              "x": 4126.68310546875,
+              "y": 3383.02001953125,
+              "z": 370.35845947265625,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 85.70226287841797
+            }
+          },
+          "807": {
+            "actor_id": 3704,
+            "type_id": "vehicle.audi.a2",
+            "attributes": {
+              "color": "0,39,105"
+            },
+            "transform": {
+              "x": 4140.17919921875,
+              "y": 3374.89892578125,
+              "z": 370.35260009765625,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 68.39485168457031
+            }
+          },
+          "808": {
+            "actor_id": 3705,
+            "type_id": "vehicle.carlamotors.european_hgv",
+            "attributes": {
+              "color": "28,28,28"
+            },
+            "transform": {
+              "x": 4153.43603515625,
+              "y": 3413.3603515625,
+              "z": 370.6053161621094,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 73.56958770751953
+            }
+          }
+        }
+      },
+      "image": "B_scattering.png",
+      "vehicle_contrast": {
+        "objects": [
+          {
+            "logical_id": 808,
+            "distance_m": 82.84,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              537,
+              357,
+              581,
+              398
+            ],
+            "object_pixels": 902,
+            "background_pixels": 4694,
+            "object_luma": 65.861,
+            "background_luma": 90.094,
+            "object_luma_std": 15.819,
+            "weber_contrast": -0.26897,
+            "michelson_contrast": 0.15538
+          },
+          {
+            "logical_id": 807,
+            "distance_m": 42.46,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              456,
+              375,
+              507,
+              412
+            ],
+            "object_pixels": 1146,
+            "background_pixels": 6366,
+            "object_luma": 79.233,
+            "background_luma": 91.159,
+            "object_luma_std": 30.848,
+            "weber_contrast": -0.13083,
+            "michelson_contrast": 0.06999
+          },
+          {
+            "logical_id": 806,
+            "distance_m": 45.78,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              794,
+              375,
+              842,
+              409
+            ],
+            "object_pixels": 1119,
+            "background_pixels": 5774,
+            "object_luma": 66.302,
+            "background_luma": 86.148,
+            "object_luma_std": 35.795,
+            "weber_contrast": -0.23038,
+            "michelson_contrast": 0.13018
+          },
+          {
+            "logical_id": 805,
+            "distance_m": 76.09,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              899,
+              372,
+              933,
+              399
+            ],
+            "object_pixels": 321,
+            "background_pixels": 3123,
+            "object_luma": 44.035,
+            "background_luma": 81.758,
+            "object_luma_std": 17.687,
+            "weber_contrast": -0.46139,
+            "michelson_contrast": 0.29988
+          },
+          {
+            "logical_id": 804,
+            "distance_m": 60.39,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              816,
+              372,
+              860,
+              403
+            ],
+            "object_pixels": 488,
+            "background_pixels": 4330,
+            "object_luma": 98.108,
+            "background_luma": 80.509,
+            "object_luma_std": 31.994,
+            "weber_contrast": 0.2186,
+            "michelson_contrast": 0.09853
+          },
+          {
+            "logical_id": 803,
+            "distance_m": 55.41,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              554,
+              378,
+              589,
+              405
+            ],
+            "object_pixels": 568,
+            "background_pixels": 2166,
+            "object_luma": 65.715,
+            "background_luma": 98.784,
+            "object_luma_std": 29.731,
+            "weber_contrast": -0.33476,
+            "michelson_contrast": 0.20103
+          },
+          {
+            "logical_id": 802,
+            "distance_m": 61.77,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              505,
+              370,
+              545,
+              403
+            ],
+            "object_pixels": 783,
+            "background_pixels": 3339,
+            "object_luma": 117.513,
+            "background_luma": 92.83,
+            "object_luma_std": 57.952,
+            "weber_contrast": 0.26589,
+            "michelson_contrast": 0.11735
+          },
+          {
+            "logical_id": 801,
+            "distance_m": 79.28,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              581,
+              379,
+              609,
+              399
+            ],
+            "object_pixels": 289,
+            "background_pixels": 1616,
+            "object_luma": 68.928,
+            "background_luma": 94.57,
+            "object_luma_std": 31.568,
+            "weber_contrast": -0.27115,
+            "michelson_contrast": 0.15684
+          },
+          {
+            "logical_id": 800,
+            "distance_m": 79.84,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              857,
+              373,
+              891,
+              398
+            ],
+            "object_pixels": 534,
+            "background_pixels": 2666,
+            "object_luma": 44.907,
+            "background_luma": 78.632,
+            "object_luma_std": 15.735,
+            "weber_contrast": -0.4289,
+            "michelson_contrast": 0.27299
+          },
+          {
+            "logical_id": 799,
+            "distance_m": 76.93,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              623,
+              373,
+              647,
+              399
+            ],
+            "object_pixels": 406,
+            "background_pixels": 1976,
+            "object_luma": 73.044,
+            "background_luma": 91.103,
+            "object_luma_std": 31.506,
+            "weber_contrast": -0.19823,
+            "michelson_contrast": 0.11002
+          }
+        ],
+        "summary": {
+          "all": {
+            "objects": 10,
+            "mean_abs_weber": 0.28091,
+            "mean_michelson": 0.16122
+          },
+          "40-60m": {
+            "objects": 3,
+            "mean_abs_weber": 0.23199,
+            "mean_michelson": 0.13373
+          },
+          "60-75m": {
+            "objects": 2,
+            "mean_abs_weber": 0.24224,
+            "mean_michelson": 0.10794
+          },
+          "75-90m": {
+            "objects": 5,
+            "mean_abs_weber": 0.32573,
+            "mean_michelson": 0.19902
+          }
+        },
+        "michelson_ratio_vs_first": 0.9754
+      }
+    },
+    {
+      "id": "C",
+      "requested_weather": {
+        "sun_altitude_angle": 45.0,
+        "sun_azimuth_angle": 0.0,
+        "fog_falloff": 0.1,
+        "rayleigh_scattering_scale": 0.0331,
+        "precipitation": 0.0,
+        "precipitation_deposits": 0.0,
+        "wetness": 0.0,
+        "wind_intensity": 0.0,
+        "cloudiness": 40.0,
+        "fog_density": 25.0,
+        "fog_distance": 10.0,
+        "scattering_intensity": 1.0,
+        "mie_scattering_scale": 0.03
+      },
+      "weather_read_back": {
+        "fog_falloff": 0.10000000149011612,
+        "precipitation": 0.0,
+        "precipitation_deposits": 0.0,
+        "rayleigh_scattering_scale": 0.03310000151395798,
+        "sun_altitude_angle": 45.0,
+        "sun_azimuth_angle": 0.0,
+        "wetness": 0.0,
+        "wind_intensity": 0.0,
+        "cloudiness": 40.0,
+        "fog_density": 25.0,
+        "fog_distance": 10.0,
+        "scattering_intensity": 1.0,
+        "mie_scattering_scale": 0.029999999329447746
+      },
+      "weather_mismatch": null,
+      "world_frame": 1773,
+      "sensor_frame": 1773,
+      "frame_matched": true,
+      "image_size": [
+        1024,
+        768
+      ],
+      "settle_ticks": 120,
+      "capture_tick_offset": 2,
+      "total_ticks_from_camera_spawn": 122,
+      "renders_before_capture": 60,
+      "settle": {
+        "renders": 60,
+        "last_window_luma_range": 0.008000000000009777,
+        "stable": true
+      },
+      "settle_luma": [
+        84.014,
+        84.258,
+        84.37,
+        84.263,
+        84.34,
+        84.407,
+        84.462,
+        84.539,
+        84.578,
+        84.608,
+        84.656,
+        84.675,
+        84.72,
+        84.763,
+        84.771,
+        84.819,
+        84.835,
+        84.852,
+        84.87,
+        84.879,
+        84.918,
+        84.931,
+        84.952,
+        84.977,
+        84.983,
+        84.985,
+        85.003,
+        85.009,
+        85.031,
+        85.047,
+        85.06,
+        85.081,
+        85.076,
+        85.076,
+        85.093,
+        85.09,
+        85.109,
+        85.122,
+        85.129,
+        85.135,
+        85.133,
+        85.133,
+        85.145,
+        85.143,
+        85.158,
+        85.166,
+        85.164,
+        85.178,
+        85.176,
+        85.171,
+        85.182,
+        85.177,
+        85.192,
+        85.193,
+        85.191,
+        85.206,
+        85.199,
+        85.199,
+        85.206,
+        85.198
+      ],
+      "capture_mean_luma": 85.207,
+      "saturation": {
+        "white_ge_250": 0.0,
+        "black_le_5": 0.0007336934407552084
+      },
+      "camera_attributes": {
+        "chromatic_aberration_intensity": "0.0",
+        "tint": "0.0",
+        "shoulder": "0.26",
+        "toe": "0.55",
+        "white_clip": "0.04",
+        "slope": "0.88",
+        "blur_radius": "0.0",
+        "blur_amount": "1.0",
+        "blade_count": "5",
+        "exposure_speed_down": "1.0",
+        "min_fstop": "1.2",
+        "exposure_speed_up": "3.0",
+        "exposure_max_bright": "11.0",
+        "motion_blur_min_object_screen_size": "0.1",
+        "bloom_intensity": "0.675",
+        "lens_flare_intensity": "0.1",
+        "black_clip": "0.0",
+        "motion_blur_max_distortion": "0.35",
+        "focal_distance": "1000.0",
+        "motion_blur_intensity": "0.45",
+        "temp": "6500.0",
+        "gamma": "2.2",
+        "enable_postprocess_effects": "true",
+        "iso": "100.0",
+        "shutter_speed": "200.0",
+        "exposure_compensation": "0.0",
+        "exposure_mode": "histogram",
+        "calibration_constant": "16.0",
+        "lens_y_size": "0.08",
+        "lens_x_size": "0.08",
+        "lens_kcube": "0.0",
+        "lens_k": "-1.0",
+        "lens_circle_multiplier": "0.0",
+        "fstop": "1.4",
+        "fov": "60.0",
+        "image_size_y": "768",
+        "chromatic_aberration_offset": "0.0",
+        "lens_circle_falloff": "5.0",
+        "image_size_x": "1024",
+        "sensor_tick": "0.1",
+        "ros_name": "sensor.camera.rgb",
+        "exposure_min_bright": "11.0",
+        "role_name": "front"
+      },
+      "scene": {
+        "snapshot_frame": 1773,
+        "ego": {
+          "x": 4119.53125,
+          "y": 3337.816162109375,
+          "z": 370.14593505859375,
+          "roll": 0.16796892881393433,
+          "pitch": 0.4103577435016632,
+          "yaw": 62.870201110839844
+        },
+        "camera": {
+          "x": 4120.54345703125,
+          "y": 3339.535888671875,
+          "z": 371.2605895996094,
+          "roll": 0.16796892881393433,
+          "pitch": 0.4103577435016632,
+          "yaw": 62.870201110839844
+        },
+        "actors": {
+          "799": {
+            "actor_id": 3696,
+            "type_id": "vehicle.volkswagen.t2_2021",
+            "attributes": {
+              "color": "0,33,5"
+            },
+            "transform": {
+              "x": 4145.17529296875,
+              "y": 3410.2109375,
+              "z": 370.5733642578125,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 72.87757110595703
+            }
+          },
+          "800": {
+            "actor_id": 3697,
+            "type_id": "vehicle.jeep.wrangler_rubicon",
+            "attributes": {
+              "color": "16,44,21"
+            },
+            "transform": {
+              "x": 4127.20654296875,
+              "y": 3417.27001953125,
+              "z": 370.6058044433594,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 93.99932098388672
+            }
+          },
+          "801": {
+            "actor_id": 3698,
+            "type_id": "vehicle.dodge.charger_2020",
+            "attributes": {
+              "color": "0,0,0"
+            },
+            "transform": {
+              "x": 4149.17919921875,
+              "y": 3411.33642578125,
+              "z": 370.5870361328125,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 73.16648864746094
+            }
+          },
+          "802": {
+            "actor_id": 3699,
+            "type_id": "vehicle.volkswagen.t2",
+            "attributes": {
+              "color": "73,12,12"
+            },
+            "transform": {
+              "x": 4146.953125,
+              "y": 3393.143310546875,
+              "z": 370.4759826660156,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 70.86968231201172
+            }
+          },
+          "803": {
+            "actor_id": 3700,
+            "type_id": "vehicle.seat.leon",
+            "attributes": {
+              "color": "42,61,214"
+            },
+            "transform": {
+              "x": 4141.634765625,
+              "y": 3388.615478515625,
+              "z": 370.4328918457031,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 70.09811401367188
+            }
+          },
+          "804": {
+            "actor_id": 3701,
+            "type_id": "vehicle.mini.cooper_s_2021",
+            "attributes": {
+              "color": "215,88,0"
+            },
+            "transform": {
+              "x": 4127.591796875,
+              "y": 3397.679931640625,
+              "z": 370.4772644042969,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 88.2505874633789
+            }
+          },
+          "805": {
+            "actor_id": 3702,
+            "type_id": "vehicle.jeep.wrangler_rubicon",
+            "attributes": {
+              "color": "168,0,27"
+            },
+            "transform": {
+              "x": 4123.91552734375,
+              "y": 3413.76611328125,
+              "z": 370.58746337890625,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 93.02413940429688
+            }
+          },
+          "806": {
+            "actor_id": 3703,
+            "type_id": "vehicle.nissan.micra",
+            "attributes": {
+              "color": "28,0,46"
+            },
+            "transform": {
+              "x": 4126.68310546875,
+              "y": 3383.02001953125,
+              "z": 370.35845947265625,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 85.70226287841797
+            }
+          },
+          "807": {
+            "actor_id": 3704,
+            "type_id": "vehicle.audi.a2",
+            "attributes": {
+              "color": "0,39,105"
+            },
+            "transform": {
+              "x": 4140.17919921875,
+              "y": 3374.89892578125,
+              "z": 370.35260009765625,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 68.39485168457031
+            }
+          },
+          "808": {
+            "actor_id": 3705,
+            "type_id": "vehicle.carlamotors.european_hgv",
+            "attributes": {
+              "color": "28,28,28"
+            },
+            "transform": {
+              "x": 4153.43603515625,
+              "y": 3413.3603515625,
+              "z": 370.6053161621094,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 73.56958770751953
+            }
+          }
+        }
+      },
+      "image": "C_cloudiness.png",
+      "vehicle_contrast": {
+        "objects": [
+          {
+            "logical_id": 808,
+            "distance_m": 82.84,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              537,
+              357,
+              581,
+              398
+            ],
+            "object_pixels": 902,
+            "background_pixels": 4694,
+            "object_luma": 72.532,
+            "background_luma": 104.553,
+            "object_luma_std": 17.532,
+            "weber_contrast": -0.30627,
+            "michelson_contrast": 0.18082
+          },
+          {
+            "logical_id": 807,
+            "distance_m": 42.46,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              456,
+              375,
+              507,
+              412
+            ],
+            "object_pixels": 1146,
+            "background_pixels": 6366,
+            "object_luma": 88.205,
+            "background_luma": 104.881,
+            "object_luma_std": 35.12,
+            "weber_contrast": -0.159,
+            "michelson_contrast": 0.08636
+          },
+          {
+            "logical_id": 806,
+            "distance_m": 45.78,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              794,
+              375,
+              842,
+              409
+            ],
+            "object_pixels": 1119,
+            "background_pixels": 5774,
+            "object_luma": 70.492,
+            "background_luma": 97.452,
+            "object_luma_std": 37.319,
+            "weber_contrast": -0.27665,
+            "michelson_contrast": 0.16053
+          },
+          {
+            "logical_id": 805,
+            "distance_m": 76.09,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              899,
+              372,
+              933,
+              399
+            ],
+            "object_pixels": 321,
+            "background_pixels": 3123,
+            "object_luma": 48.643,
+            "background_luma": 92.276,
+            "object_luma_std": 18.013,
+            "weber_contrast": -0.47285,
+            "michelson_contrast": 0.30963
+          },
+          {
+            "logical_id": 804,
+            "distance_m": 60.39,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              816,
+              372,
+              860,
+              403
+            ],
+            "object_pixels": 488,
+            "background_pixels": 4330,
+            "object_luma": 111.727,
+            "background_luma": 90.966,
+            "object_luma_std": 37.282,
+            "weber_contrast": 0.22822,
+            "michelson_contrast": 0.10242
+          },
+          {
+            "logical_id": 803,
+            "distance_m": 55.41,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              554,
+              378,
+              589,
+              405
+            ],
+            "object_pixels": 568,
+            "background_pixels": 2166,
+            "object_luma": 71.949,
+            "background_luma": 111.293,
+            "object_luma_std": 31.182,
+            "weber_contrast": -0.35351,
+            "michelson_contrast": 0.21471
+          },
+          {
+            "logical_id": 802,
+            "distance_m": 61.77,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              505,
+              370,
+              545,
+              403
+            ],
+            "object_pixels": 783,
+            "background_pixels": 3339,
+            "object_luma": 127.269,
+            "background_luma": 107.724,
+            "object_luma_std": 63.001,
+            "weber_contrast": 0.18144,
+            "michelson_contrast": 0.08318
+          },
+          {
+            "logical_id": 801,
+            "distance_m": 79.28,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              581,
+              379,
+              609,
+              399
+            ],
+            "object_pixels": 289,
+            "background_pixels": 1616,
+            "object_luma": 73.93,
+            "background_luma": 105.819,
+            "object_luma_std": 32.009,
+            "weber_contrast": -0.30135,
+            "michelson_contrast": 0.17741
+          },
+          {
+            "logical_id": 800,
+            "distance_m": 79.84,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              857,
+              373,
+              891,
+              398
+            ],
+            "object_pixels": 534,
+            "background_pixels": 2666,
+            "object_luma": 52.592,
+            "background_luma": 88.853,
+            "object_luma_std": 18.733,
+            "weber_contrast": -0.4081,
+            "michelson_contrast": 0.25636
+          },
+          {
+            "logical_id": 799,
+            "distance_m": 76.93,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              623,
+              373,
+              647,
+              399
+            ],
+            "object_pixels": 406,
+            "background_pixels": 1976,
+            "object_luma": 83.075,
+            "background_luma": 103.332,
+            "object_luma_std": 36.766,
+            "weber_contrast": -0.19604,
+            "michelson_contrast": 0.10867
+          }
+        ],
+        "summary": {
+          "all": {
+            "objects": 10,
+            "mean_abs_weber": 0.28834,
+            "mean_michelson": 0.16801
+          },
+          "40-60m": {
+            "objects": 3,
+            "mean_abs_weber": 0.26305,
+            "mean_michelson": 0.15387
+          },
+          "60-75m": {
+            "objects": 2,
+            "mean_abs_weber": 0.20483,
+            "mean_michelson": 0.0928
+          },
+          "75-90m": {
+            "objects": 5,
+            "mean_abs_weber": 0.33692,
+            "mean_michelson": 0.20658
+          }
+        },
+        "michelson_ratio_vs_first": 1.0165
+      }
+    },
+    {
+      "id": "D",
+      "requested_weather": {
+        "sun_altitude_angle": 45.0,
+        "sun_azimuth_angle": 0.0,
+        "fog_falloff": 0.1,
+        "rayleigh_scattering_scale": 0.0331,
+        "precipitation": 0.0,
+        "precipitation_deposits": 0.0,
+        "wetness": 0.0,
+        "wind_intensity": 0.0,
+        "cloudiness": 40.0,
+        "fog_density": 40.0,
+        "fog_distance": 10.0,
+        "scattering_intensity": 1.0,
+        "mie_scattering_scale": 0.03
+      },
+      "weather_read_back": {
+        "fog_falloff": 0.10000000149011612,
+        "precipitation": 0.0,
+        "precipitation_deposits": 0.0,
+        "rayleigh_scattering_scale": 0.03310000151395798,
+        "sun_altitude_angle": 45.0,
+        "sun_azimuth_angle": 0.0,
+        "wetness": 0.0,
+        "wind_intensity": 0.0,
+        "cloudiness": 40.0,
+        "fog_density": 40.0,
+        "fog_distance": 10.0,
+        "scattering_intensity": 1.0,
+        "mie_scattering_scale": 0.029999999329447746
+      },
+      "weather_mismatch": null,
+      "world_frame": 1901,
+      "sensor_frame": 1901,
+      "frame_matched": true,
+      "image_size": [
+        1024,
+        768
+      ],
+      "settle_ticks": 120,
+      "capture_tick_offset": 2,
+      "total_ticks_from_camera_spawn": 122,
+      "renders_before_capture": 60,
+      "settle": {
+        "renders": 60,
+        "last_window_luma_range": 0.018000000000000682,
+        "stable": true
+      },
+      "settle_luma": [
+        72.615,
+        72.684,
+        72.755,
+        72.62,
+        72.648,
+        72.688,
+        72.719,
+        72.765,
+        72.789,
+        72.813,
+        72.85,
+        72.851,
+        72.885,
+        72.902,
+        72.916,
+        72.937,
+        72.951,
+        72.959,
+        72.974,
+        72.975,
+        73.005,
+        73.013,
+        73.023,
+        73.033,
+        73.049,
+        73.041,
+        73.05,
+        73.059,
+        73.075,
+        73.086,
+        73.094,
+        73.096,
+        73.093,
+        73.088,
+        73.104,
+        73.096,
+        73.123,
+        73.125,
+        73.134,
+        73.131,
+        73.131,
+        73.131,
+        73.141,
+        73.137,
+        73.157,
+        73.16,
+        73.156,
+        73.155,
+        73.164,
+        73.157,
+        73.173,
+        73.171,
+        73.186,
+        73.183,
+        73.183,
+        73.192,
+        73.195,
+        73.192,
+        73.201,
+        73.21
+      ],
+      "capture_mean_luma": 73.213,
+      "saturation": {
+        "white_ge_250": 0.0,
+        "black_le_5": 8.392333984375e-05
+      },
+      "camera_attributes": {
+        "chromatic_aberration_intensity": "0.0",
+        "tint": "0.0",
+        "shoulder": "0.26",
+        "toe": "0.55",
+        "white_clip": "0.04",
+        "slope": "0.88",
+        "blur_radius": "0.0",
+        "blur_amount": "1.0",
+        "blade_count": "5",
+        "exposure_speed_down": "1.0",
+        "min_fstop": "1.2",
+        "exposure_speed_up": "3.0",
+        "exposure_max_bright": "11.0",
+        "motion_blur_min_object_screen_size": "0.1",
+        "bloom_intensity": "0.675",
+        "lens_flare_intensity": "0.1",
+        "black_clip": "0.0",
+        "motion_blur_max_distortion": "0.35",
+        "focal_distance": "1000.0",
+        "motion_blur_intensity": "0.45",
+        "temp": "6500.0",
+        "gamma": "2.2",
+        "enable_postprocess_effects": "true",
+        "iso": "100.0",
+        "shutter_speed": "200.0",
+        "exposure_compensation": "0.0",
+        "exposure_mode": "histogram",
+        "calibration_constant": "16.0",
+        "lens_y_size": "0.08",
+        "lens_x_size": "0.08",
+        "lens_kcube": "0.0",
+        "lens_k": "-1.0",
+        "lens_circle_multiplier": "0.0",
+        "fstop": "1.4",
+        "fov": "60.0",
+        "image_size_y": "768",
+        "chromatic_aberration_offset": "0.0",
+        "lens_circle_falloff": "5.0",
+        "image_size_x": "1024",
+        "sensor_tick": "0.1",
+        "ros_name": "sensor.camera.rgb",
+        "exposure_min_bright": "11.0",
+        "role_name": "front"
+      },
+      "scene": {
+        "snapshot_frame": 1901,
+        "ego": {
+          "x": 4119.53125,
+          "y": 3337.816162109375,
+          "z": 370.14593505859375,
+          "roll": 0.16796892881393433,
+          "pitch": 0.4103577435016632,
+          "yaw": 62.870201110839844
+        },
+        "camera": {
+          "x": 4120.54345703125,
+          "y": 3339.535888671875,
+          "z": 371.2605895996094,
+          "roll": 0.16796892881393433,
+          "pitch": 0.4103577435016632,
+          "yaw": 62.870201110839844
+        },
+        "actors": {
+          "799": {
+            "actor_id": 3696,
+            "type_id": "vehicle.volkswagen.t2_2021",
+            "attributes": {
+              "color": "0,33,5"
+            },
+            "transform": {
+              "x": 4145.17529296875,
+              "y": 3410.2109375,
+              "z": 370.5733642578125,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 72.87757110595703
+            }
+          },
+          "800": {
+            "actor_id": 3697,
+            "type_id": "vehicle.jeep.wrangler_rubicon",
+            "attributes": {
+              "color": "16,44,21"
+            },
+            "transform": {
+              "x": 4127.20654296875,
+              "y": 3417.27001953125,
+              "z": 370.6058044433594,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 93.99932098388672
+            }
+          },
+          "801": {
+            "actor_id": 3698,
+            "type_id": "vehicle.dodge.charger_2020",
+            "attributes": {
+              "color": "0,0,0"
+            },
+            "transform": {
+              "x": 4149.17919921875,
+              "y": 3411.33642578125,
+              "z": 370.5870361328125,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 73.16648864746094
+            }
+          },
+          "802": {
+            "actor_id": 3699,
+            "type_id": "vehicle.volkswagen.t2",
+            "attributes": {
+              "color": "73,12,12"
+            },
+            "transform": {
+              "x": 4146.953125,
+              "y": 3393.143310546875,
+              "z": 370.4759826660156,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 70.86968231201172
+            }
+          },
+          "803": {
+            "actor_id": 3700,
+            "type_id": "vehicle.seat.leon",
+            "attributes": {
+              "color": "42,61,214"
+            },
+            "transform": {
+              "x": 4141.634765625,
+              "y": 3388.615478515625,
+              "z": 370.4328918457031,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 70.09811401367188
+            }
+          },
+          "804": {
+            "actor_id": 3701,
+            "type_id": "vehicle.mini.cooper_s_2021",
+            "attributes": {
+              "color": "215,88,0"
+            },
+            "transform": {
+              "x": 4127.591796875,
+              "y": 3397.679931640625,
+              "z": 370.4772644042969,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 88.2505874633789
+            }
+          },
+          "805": {
+            "actor_id": 3702,
+            "type_id": "vehicle.jeep.wrangler_rubicon",
+            "attributes": {
+              "color": "168,0,27"
+            },
+            "transform": {
+              "x": 4123.91552734375,
+              "y": 3413.76611328125,
+              "z": 370.58746337890625,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 93.02413940429688
+            }
+          },
+          "806": {
+            "actor_id": 3703,
+            "type_id": "vehicle.nissan.micra",
+            "attributes": {
+              "color": "28,0,46"
+            },
+            "transform": {
+              "x": 4126.68310546875,
+              "y": 3383.02001953125,
+              "z": 370.35845947265625,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 85.70226287841797
+            }
+          },
+          "807": {
+            "actor_id": 3704,
+            "type_id": "vehicle.audi.a2",
+            "attributes": {
+              "color": "0,39,105"
+            },
+            "transform": {
+              "x": 4140.17919921875,
+              "y": 3374.89892578125,
+              "z": 370.35260009765625,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 68.39485168457031
+            }
+          },
+          "808": {
+            "actor_id": 3705,
+            "type_id": "vehicle.carlamotors.european_hgv",
+            "attributes": {
+              "color": "28,28,28"
+            },
+            "transform": {
+              "x": 4153.43603515625,
+              "y": 3413.3603515625,
+              "z": 370.6053161621094,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 73.56958770751953
+            }
+          }
+        }
+      },
+      "image": "D_density40.png",
+      "vehicle_contrast": {
+        "objects": [
+          {
+            "logical_id": 808,
+            "distance_m": 82.84,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              537,
+              357,
+              581,
+              398
+            ],
+            "object_pixels": 902,
+            "background_pixels": 4694,
+            "object_luma": 78.571,
+            "background_luma": 96.247,
+            "object_luma_std": 11.198,
+            "weber_contrast": -0.18365,
+            "michelson_contrast": 0.10111
+          },
+          {
+            "logical_id": 807,
+            "distance_m": 42.46,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              456,
+              375,
+              507,
+              412
+            ],
+            "object_pixels": 1146,
+            "background_pixels": 6366,
+            "object_luma": 82.75,
+            "background_luma": 94.345,
+            "object_luma_std": 25.51,
+            "weber_contrast": -0.1229,
+            "michelson_contrast": 0.06547
+          },
+          {
+            "logical_id": 806,
+            "distance_m": 45.78,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              794,
+              375,
+              842,
+              409
+            ],
+            "object_pixels": 1119,
+            "background_pixels": 5774,
+            "object_luma": 71.94,
+            "background_luma": 92.111,
+            "object_luma_std": 30.76,
+            "weber_contrast": -0.21899,
+            "michelson_contrast": 0.12296
+          },
+          {
+            "logical_id": 805,
+            "distance_m": 76.09,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              899,
+              372,
+              933,
+              399
+            ],
+            "object_pixels": 321,
+            "background_pixels": 3123,
+            "object_luma": 59.599,
+            "background_luma": 88.938,
+            "object_luma_std": 13.632,
+            "weber_contrast": -0.32988,
+            "michelson_contrast": 0.19752
+          },
+          {
+            "logical_id": 804,
+            "distance_m": 60.39,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              816,
+              372,
+              860,
+              403
+            ],
+            "object_pixels": 488,
+            "background_pixels": 4330,
+            "object_luma": 100.557,
+            "background_luma": 88.385,
+            "object_luma_std": 26.51,
+            "weber_contrast": 0.13772,
+            "michelson_contrast": 0.06442
+          },
+          {
+            "logical_id": 803,
+            "distance_m": 55.41,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              554,
+              378,
+              589,
+              405
+            ],
+            "object_pixels": 568,
+            "background_pixels": 2166,
+            "object_luma": 75.558,
+            "background_luma": 101.586,
+            "object_luma_std": 24.006,
+            "weber_contrast": -0.25622,
+            "michelson_contrast": 0.14693
+          },
+          {
+            "logical_id": 802,
+            "distance_m": 61.77,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              505,
+              370,
+              545,
+              403
+            ],
+            "object_pixels": 783,
+            "background_pixels": 3339,
+            "object_luma": 120.016,
+            "background_luma": 96.971,
+            "object_luma_std": 50.416,
+            "weber_contrast": 0.23765,
+            "michelson_contrast": 0.1062
+          },
+          {
+            "logical_id": 801,
+            "distance_m": 79.28,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              581,
+              379,
+              609,
+              399
+            ],
+            "object_pixels": 289,
+            "background_pixels": 1616,
+            "object_luma": 81.362,
+            "background_luma": 100.047,
+            "object_luma_std": 25.225,
+            "weber_contrast": -0.18676,
+            "michelson_contrast": 0.103
+          },
+          {
+            "logical_id": 800,
+            "distance_m": 79.84,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              857,
+              373,
+              891,
+              398
+            ],
+            "object_pixels": 534,
+            "background_pixels": 2666,
+            "object_luma": 61.08,
+            "background_luma": 87.331,
+            "object_luma_std": 11.642,
+            "weber_contrast": -0.30059,
+            "michelson_contrast": 0.17688
+          },
+          {
+            "logical_id": 799,
+            "distance_m": 76.93,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              623,
+              373,
+              647,
+              399
+            ],
+            "object_pixels": 406,
+            "background_pixels": 1976,
+            "object_luma": 82.8,
+            "background_luma": 98.517,
+            "object_luma_std": 23.988,
+            "weber_contrast": -0.15953,
+            "michelson_contrast": 0.08668
+          }
+        ],
+        "summary": {
+          "all": {
+            "objects": 10,
+            "mean_abs_weber": 0.21339,
+            "mean_michelson": 0.11712
+          },
+          "40-60m": {
+            "objects": 3,
+            "mean_abs_weber": 0.19937,
+            "mean_michelson": 0.11179
+          },
+          "60-75m": {
+            "objects": 2,
+            "mean_abs_weber": 0.18768,
+            "mean_michelson": 0.08531
+          },
+          "75-90m": {
+            "objects": 5,
+            "mean_abs_weber": 0.23208,
+            "mean_michelson": 0.13304
+          }
+        },
+        "michelson_ratio_vs_first": 0.7086
+      }
+    },
+    {
+      "id": "E",
+      "requested_weather": {
+        "sun_altitude_angle": 45.0,
+        "sun_azimuth_angle": 0.0,
+        "fog_falloff": 0.1,
+        "rayleigh_scattering_scale": 0.0331,
+        "precipitation": 0.0,
+        "precipitation_deposits": 0.0,
+        "wetness": 0.0,
+        "wind_intensity": 0.0,
+        "cloudiness": 40.0,
+        "fog_density": 40.0,
+        "fog_distance": 5.0,
+        "scattering_intensity": 1.0,
+        "mie_scattering_scale": 0.03
+      },
+      "weather_read_back": {
+        "fog_falloff": 0.10000000149011612,
+        "precipitation": 0.0,
+        "precipitation_deposits": 0.0,
+        "rayleigh_scattering_scale": 0.03310000151395798,
+        "sun_altitude_angle": 45.0,
+        "sun_azimuth_angle": 0.0,
+        "wetness": 0.0,
+        "wind_intensity": 0.0,
+        "cloudiness": 40.0,
+        "fog_density": 40.0,
+        "fog_distance": 5.0,
+        "scattering_intensity": 1.0,
+        "mie_scattering_scale": 0.029999999329447746
+      },
+      "weather_mismatch": null,
+      "world_frame": 2029,
+      "sensor_frame": 2029,
+      "frame_matched": true,
+      "image_size": [
+        1024,
+        768
+      ],
+      "settle_ticks": 120,
+      "capture_tick_offset": 2,
+      "total_ticks_from_camera_spawn": 122,
+      "renders_before_capture": 60,
+      "settle": {
+        "renders": 60,
+        "last_window_luma_range": 0.012999999999991019,
+        "stable": true
+      },
+      "settle_luma": [
+        73.855,
+        73.92,
+        73.972,
+        73.827,
+        73.874,
+        73.896,
+        73.93,
+        73.98,
+        74.009,
+        74.028,
+        74.065,
+        74.065,
+        74.091,
+        74.123,
+        74.132,
+        74.161,
+        74.175,
+        74.182,
+        74.193,
+        74.199,
+        74.22,
+        74.227,
+        74.243,
+        74.249,
+        74.261,
+        74.256,
+        74.266,
+        74.276,
+        74.291,
+        74.3,
+        74.304,
+        74.314,
+        74.307,
+        74.298,
+        74.323,
+        74.31,
+        74.333,
+        74.335,
+        74.337,
+        74.337,
+        74.337,
+        74.337,
+        74.339,
+        74.346,
+        74.356,
+        74.359,
+        74.351,
+        74.35,
+        74.358,
+        74.347,
+        74.36,
+        74.358,
+        74.367,
+        74.364,
+        74.36,
+        74.371,
+        74.359,
+        74.358,
+        74.365,
+        74.361
+      ],
+      "capture_mean_luma": 74.363,
+      "saturation": {
+        "white_ge_250": 0.0,
+        "black_le_5": 5.9763590494791664e-05
+      },
+      "camera_attributes": {
+        "chromatic_aberration_intensity": "0.0",
+        "tint": "0.0",
+        "shoulder": "0.26",
+        "toe": "0.55",
+        "white_clip": "0.04",
+        "slope": "0.88",
+        "blur_radius": "0.0",
+        "blur_amount": "1.0",
+        "blade_count": "5",
+        "exposure_speed_down": "1.0",
+        "min_fstop": "1.2",
+        "exposure_speed_up": "3.0",
+        "exposure_max_bright": "11.0",
+        "motion_blur_min_object_screen_size": "0.1",
+        "bloom_intensity": "0.675",
+        "lens_flare_intensity": "0.1",
+        "black_clip": "0.0",
+        "motion_blur_max_distortion": "0.35",
+        "focal_distance": "1000.0",
+        "motion_blur_intensity": "0.45",
+        "temp": "6500.0",
+        "gamma": "2.2",
+        "enable_postprocess_effects": "true",
+        "iso": "100.0",
+        "shutter_speed": "200.0",
+        "exposure_compensation": "0.0",
+        "exposure_mode": "histogram",
+        "calibration_constant": "16.0",
+        "lens_y_size": "0.08",
+        "lens_x_size": "0.08",
+        "lens_kcube": "0.0",
+        "lens_k": "-1.0",
+        "lens_circle_multiplier": "0.0",
+        "fstop": "1.4",
+        "fov": "60.0",
+        "image_size_y": "768",
+        "chromatic_aberration_offset": "0.0",
+        "lens_circle_falloff": "5.0",
+        "image_size_x": "1024",
+        "sensor_tick": "0.1",
+        "ros_name": "sensor.camera.rgb",
+        "exposure_min_bright": "11.0",
+        "role_name": "front"
+      },
+      "scene": {
+        "snapshot_frame": 2029,
+        "ego": {
+          "x": 4119.53125,
+          "y": 3337.816162109375,
+          "z": 370.14593505859375,
+          "roll": 0.16796892881393433,
+          "pitch": 0.4103577435016632,
+          "yaw": 62.870201110839844
+        },
+        "camera": {
+          "x": 4120.54345703125,
+          "y": 3339.535888671875,
+          "z": 371.2605895996094,
+          "roll": 0.16796892881393433,
+          "pitch": 0.4103577435016632,
+          "yaw": 62.870201110839844
+        },
+        "actors": {
+          "799": {
+            "actor_id": 3696,
+            "type_id": "vehicle.volkswagen.t2_2021",
+            "attributes": {
+              "color": "0,33,5"
+            },
+            "transform": {
+              "x": 4145.17529296875,
+              "y": 3410.2109375,
+              "z": 370.5733642578125,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 72.87757110595703
+            }
+          },
+          "800": {
+            "actor_id": 3697,
+            "type_id": "vehicle.jeep.wrangler_rubicon",
+            "attributes": {
+              "color": "16,44,21"
+            },
+            "transform": {
+              "x": 4127.20654296875,
+              "y": 3417.27001953125,
+              "z": 370.6058044433594,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 93.99932098388672
+            }
+          },
+          "801": {
+            "actor_id": 3698,
+            "type_id": "vehicle.dodge.charger_2020",
+            "attributes": {
+              "color": "0,0,0"
+            },
+            "transform": {
+              "x": 4149.17919921875,
+              "y": 3411.33642578125,
+              "z": 370.5870361328125,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 73.16648864746094
+            }
+          },
+          "802": {
+            "actor_id": 3699,
+            "type_id": "vehicle.volkswagen.t2",
+            "attributes": {
+              "color": "73,12,12"
+            },
+            "transform": {
+              "x": 4146.953125,
+              "y": 3393.143310546875,
+              "z": 370.4759826660156,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 70.86968231201172
+            }
+          },
+          "803": {
+            "actor_id": 3700,
+            "type_id": "vehicle.seat.leon",
+            "attributes": {
+              "color": "42,61,214"
+            },
+            "transform": {
+              "x": 4141.634765625,
+              "y": 3388.615478515625,
+              "z": 370.4328918457031,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 70.09811401367188
+            }
+          },
+          "804": {
+            "actor_id": 3701,
+            "type_id": "vehicle.mini.cooper_s_2021",
+            "attributes": {
+              "color": "215,88,0"
+            },
+            "transform": {
+              "x": 4127.591796875,
+              "y": 3397.679931640625,
+              "z": 370.4772644042969,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 88.2505874633789
+            }
+          },
+          "805": {
+            "actor_id": 3702,
+            "type_id": "vehicle.jeep.wrangler_rubicon",
+            "attributes": {
+              "color": "168,0,27"
+            },
+            "transform": {
+              "x": 4123.91552734375,
+              "y": 3413.76611328125,
+              "z": 370.58746337890625,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 93.02413940429688
+            }
+          },
+          "806": {
+            "actor_id": 3703,
+            "type_id": "vehicle.nissan.micra",
+            "attributes": {
+              "color": "28,0,46"
+            },
+            "transform": {
+              "x": 4126.68310546875,
+              "y": 3383.02001953125,
+              "z": 370.35845947265625,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 85.70226287841797
+            }
+          },
+          "807": {
+            "actor_id": 3704,
+            "type_id": "vehicle.audi.a2",
+            "attributes": {
+              "color": "0,39,105"
+            },
+            "transform": {
+              "x": 4140.17919921875,
+              "y": 3374.89892578125,
+              "z": 370.35260009765625,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 68.39485168457031
+            }
+          },
+          "808": {
+            "actor_id": 3705,
+            "type_id": "vehicle.carlamotors.european_hgv",
+            "attributes": {
+              "color": "28,28,28"
+            },
+            "transform": {
+              "x": 4153.43603515625,
+              "y": 3413.3603515625,
+              "z": 370.6053161621094,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 73.56958770751953
+            }
+          }
+        }
+      },
+      "image": "E_distance5.png",
+      "vehicle_contrast": {
+        "objects": [
+          {
+            "logical_id": 808,
+            "distance_m": 82.84,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              537,
+              357,
+              581,
+              398
+            ],
+            "object_pixels": 902,
+            "background_pixels": 4694,
+            "object_luma": 80.276,
+            "background_luma": 97.5,
+            "object_luma_std": 10.855,
+            "weber_contrast": -0.17666,
+            "michelson_contrast": 0.09689
+          },
+          {
+            "logical_id": 807,
+            "distance_m": 42.46,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              456,
+              375,
+              507,
+              412
+            ],
+            "object_pixels": 1146,
+            "background_pixels": 6366,
+            "object_luma": 83.67,
+            "background_luma": 95.314,
+            "object_luma_std": 25.134,
+            "weber_contrast": -0.12216,
+            "michelson_contrast": 0.06506
+          },
+          {
+            "logical_id": 806,
+            "distance_m": 45.78,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              794,
+              375,
+              842,
+              409
+            ],
+            "object_pixels": 1119,
+            "background_pixels": 5774,
+            "object_luma": 72.967,
+            "background_luma": 93.226,
+            "object_luma_std": 30.348,
+            "weber_contrast": -0.21731,
+            "michelson_contrast": 0.1219
+          },
+          {
+            "logical_id": 805,
+            "distance_m": 76.09,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              899,
+              372,
+              933,
+              399
+            ],
+            "object_pixels": 321,
+            "background_pixels": 3123,
+            "object_luma": 61.379,
+            "background_luma": 90.156,
+            "object_luma_std": 13.416,
+            "weber_contrast": -0.31919,
+            "michelson_contrast": 0.1899
+          },
+          {
+            "logical_id": 804,
+            "distance_m": 60.39,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              816,
+              372,
+              860,
+              403
+            ],
+            "object_pixels": 488,
+            "background_pixels": 4330,
+            "object_luma": 101.437,
+            "background_luma": 89.632,
+            "object_luma_std": 26.123,
+            "weber_contrast": 0.1317,
+            "michelson_contrast": 0.06178
+          },
+          {
+            "logical_id": 803,
+            "distance_m": 55.41,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              554,
+              378,
+              589,
+              405
+            ],
+            "object_pixels": 568,
+            "background_pixels": 2166,
+            "object_luma": 77.045,
+            "background_luma": 102.516,
+            "object_luma_std": 23.472,
+            "weber_contrast": -0.24846,
+            "michelson_contrast": 0.14185
+          },
+          {
+            "logical_id": 802,
+            "distance_m": 61.77,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              505,
+              370,
+              545,
+              403
+            ],
+            "object_pixels": 783,
+            "background_pixels": 3339,
+            "object_luma": 120.858,
+            "background_luma": 98.061,
+            "object_luma_std": 49.815,
+            "weber_contrast": 0.23248,
+            "michelson_contrast": 0.10413
+          },
+          {
+            "logical_id": 801,
+            "distance_m": 79.28,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              581,
+              379,
+              609,
+              399
+            ],
+            "object_pixels": 289,
+            "background_pixels": 1616,
+            "object_luma": 82.919,
+            "background_luma": 101.19,
+            "object_luma_std": 24.608,
+            "weber_contrast": -0.18057,
+            "michelson_contrast": 0.09924
+          },
+          {
+            "logical_id": 800,
+            "distance_m": 79.84,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              857,
+              373,
+              891,
+              398
+            ],
+            "object_pixels": 534,
+            "background_pixels": 2666,
+            "object_luma": 63.077,
+            "background_luma": 88.643,
+            "object_luma_std": 11.325,
+            "weber_contrast": -0.28842,
+            "michelson_contrast": 0.16851
+          },
+          {
+            "logical_id": 799,
+            "distance_m": 76.93,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              623,
+              373,
+              647,
+              399
+            ],
+            "object_pixels": 406,
+            "background_pixels": 1976,
+            "object_luma": 84.393,
+            "background_luma": 99.816,
+            "object_luma_std": 23.38,
+            "weber_contrast": -0.15451,
+            "michelson_contrast": 0.08373
+          }
+        ],
+        "summary": {
+          "all": {
+            "objects": 10,
+            "mean_abs_weber": 0.20715,
+            "mean_michelson": 0.1133
+          },
+          "40-60m": {
+            "objects": 3,
+            "mean_abs_weber": 0.19598,
+            "mean_michelson": 0.1096
+          },
+          "60-75m": {
+            "objects": 2,
+            "mean_abs_weber": 0.18209,
+            "mean_michelson": 0.08296
+          },
+          "75-90m": {
+            "objects": 5,
+            "mean_abs_weber": 0.22387,
+            "mean_michelson": 0.12765
+          }
+        },
+        "michelson_ratio_vs_first": 0.6855
+      }
+    },
+    {
+      "id": "F",
+      "requested_weather": {
+        "sun_altitude_angle": 45.0,
+        "sun_azimuth_angle": 0.0,
+        "fog_falloff": 0.1,
+        "rayleigh_scattering_scale": 0.0331,
+        "precipitation": 0.0,
+        "precipitation_deposits": 0.0,
+        "wetness": 0.0,
+        "wind_intensity": 0.0,
+        "cloudiness": 40.0,
+        "fog_density": 60.0,
+        "fog_distance": 5.0,
+        "scattering_intensity": 1.0,
+        "mie_scattering_scale": 0.03
+      },
+      "weather_read_back": {
+        "fog_falloff": 0.10000000149011612,
+        "precipitation": 0.0,
+        "precipitation_deposits": 0.0,
+        "rayleigh_scattering_scale": 0.03310000151395798,
+        "sun_altitude_angle": 45.0,
+        "sun_azimuth_angle": 0.0,
+        "wetness": 0.0,
+        "wind_intensity": 0.0,
+        "cloudiness": 40.0,
+        "fog_density": 60.0,
+        "fog_distance": 5.0,
+        "scattering_intensity": 1.0,
+        "mie_scattering_scale": 0.029999999329447746
+      },
+      "weather_mismatch": null,
+      "world_frame": 2157,
+      "sensor_frame": 2157,
+      "frame_matched": true,
+      "image_size": [
+        1024,
+        768
+      ],
+      "settle_ticks": 120,
+      "capture_tick_offset": 2,
+      "total_ticks_from_camera_spawn": 122,
+      "renders_before_capture": 60,
+      "settle": {
+        "renders": 60,
+        "last_window_luma_range": 0.012000000000000455,
+        "stable": true
+      },
+      "settle_luma": [
+        72.6,
+        72.646,
+        72.697,
+        72.55,
+        72.58,
+        72.6,
+        72.633,
+        72.663,
+        72.695,
+        72.711,
+        72.721,
+        72.731,
+        72.756,
+        72.771,
+        72.78,
+        72.799,
+        72.814,
+        72.815,
+        72.824,
+        72.823,
+        72.841,
+        72.85,
+        72.861,
+        72.866,
+        72.874,
+        72.867,
+        72.874,
+        72.881,
+        72.893,
+        72.9,
+        72.905,
+        72.897,
+        72.904,
+        72.898,
+        72.908,
+        72.909,
+        72.923,
+        72.92,
+        72.924,
+        72.923,
+        72.922,
+        72.921,
+        72.927,
+        72.931,
+        72.939,
+        72.936,
+        72.938,
+        72.933,
+        72.937,
+        72.936,
+        72.942,
+        72.945,
+        72.948,
+        72.943,
+        72.948,
+        72.943,
+        72.949,
+        72.949,
+        72.955,
+        72.948
+      ],
+      "capture_mean_luma": 72.963,
+      "saturation": {
+        "white_ge_250": 0.0,
+        "black_le_5": 2.4159749348958332e-05
+      },
+      "camera_attributes": {
+        "chromatic_aberration_intensity": "0.0",
+        "tint": "0.0",
+        "shoulder": "0.26",
+        "toe": "0.55",
+        "white_clip": "0.04",
+        "slope": "0.88",
+        "blur_radius": "0.0",
+        "blur_amount": "1.0",
+        "blade_count": "5",
+        "exposure_speed_down": "1.0",
+        "min_fstop": "1.2",
+        "exposure_speed_up": "3.0",
+        "exposure_max_bright": "11.0",
+        "motion_blur_min_object_screen_size": "0.1",
+        "bloom_intensity": "0.675",
+        "lens_flare_intensity": "0.1",
+        "black_clip": "0.0",
+        "motion_blur_max_distortion": "0.35",
+        "focal_distance": "1000.0",
+        "motion_blur_intensity": "0.45",
+        "temp": "6500.0",
+        "gamma": "2.2",
+        "enable_postprocess_effects": "true",
+        "iso": "100.0",
+        "shutter_speed": "200.0",
+        "exposure_compensation": "0.0",
+        "exposure_mode": "histogram",
+        "calibration_constant": "16.0",
+        "lens_y_size": "0.08",
+        "lens_x_size": "0.08",
+        "lens_kcube": "0.0",
+        "lens_k": "-1.0",
+        "lens_circle_multiplier": "0.0",
+        "fstop": "1.4",
+        "fov": "60.0",
+        "image_size_y": "768",
+        "chromatic_aberration_offset": "0.0",
+        "lens_circle_falloff": "5.0",
+        "image_size_x": "1024",
+        "sensor_tick": "0.1",
+        "ros_name": "sensor.camera.rgb",
+        "exposure_min_bright": "11.0",
+        "role_name": "front"
+      },
+      "scene": {
+        "snapshot_frame": 2157,
+        "ego": {
+          "x": 4119.53125,
+          "y": 3337.816162109375,
+          "z": 370.14593505859375,
+          "roll": 0.16796892881393433,
+          "pitch": 0.4103577435016632,
+          "yaw": 62.870201110839844
+        },
+        "camera": {
+          "x": 4120.54345703125,
+          "y": 3339.535888671875,
+          "z": 371.2605895996094,
+          "roll": 0.16796892881393433,
+          "pitch": 0.4103577435016632,
+          "yaw": 62.870201110839844
+        },
+        "actors": {
+          "799": {
+            "actor_id": 3696,
+            "type_id": "vehicle.volkswagen.t2_2021",
+            "attributes": {
+              "color": "0,33,5"
+            },
+            "transform": {
+              "x": 4145.17529296875,
+              "y": 3410.2109375,
+              "z": 370.5733642578125,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 72.87757110595703
+            }
+          },
+          "800": {
+            "actor_id": 3697,
+            "type_id": "vehicle.jeep.wrangler_rubicon",
+            "attributes": {
+              "color": "16,44,21"
+            },
+            "transform": {
+              "x": 4127.20654296875,
+              "y": 3417.27001953125,
+              "z": 370.6058044433594,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 93.99932098388672
+            }
+          },
+          "801": {
+            "actor_id": 3698,
+            "type_id": "vehicle.dodge.charger_2020",
+            "attributes": {
+              "color": "0,0,0"
+            },
+            "transform": {
+              "x": 4149.17919921875,
+              "y": 3411.33642578125,
+              "z": 370.5870361328125,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 73.16648864746094
+            }
+          },
+          "802": {
+            "actor_id": 3699,
+            "type_id": "vehicle.volkswagen.t2",
+            "attributes": {
+              "color": "73,12,12"
+            },
+            "transform": {
+              "x": 4146.953125,
+              "y": 3393.143310546875,
+              "z": 370.4759826660156,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 70.86968231201172
+            }
+          },
+          "803": {
+            "actor_id": 3700,
+            "type_id": "vehicle.seat.leon",
+            "attributes": {
+              "color": "42,61,214"
+            },
+            "transform": {
+              "x": 4141.634765625,
+              "y": 3388.615478515625,
+              "z": 370.4328918457031,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 70.09811401367188
+            }
+          },
+          "804": {
+            "actor_id": 3701,
+            "type_id": "vehicle.mini.cooper_s_2021",
+            "attributes": {
+              "color": "215,88,0"
+            },
+            "transform": {
+              "x": 4127.591796875,
+              "y": 3397.679931640625,
+              "z": 370.4772644042969,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 88.2505874633789
+            }
+          },
+          "805": {
+            "actor_id": 3702,
+            "type_id": "vehicle.jeep.wrangler_rubicon",
+            "attributes": {
+              "color": "168,0,27"
+            },
+            "transform": {
+              "x": 4123.91552734375,
+              "y": 3413.76611328125,
+              "z": 370.58746337890625,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 93.02413940429688
+            }
+          },
+          "806": {
+            "actor_id": 3703,
+            "type_id": "vehicle.nissan.micra",
+            "attributes": {
+              "color": "28,0,46"
+            },
+            "transform": {
+              "x": 4126.68310546875,
+              "y": 3383.02001953125,
+              "z": 370.35845947265625,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 85.70226287841797
+            }
+          },
+          "807": {
+            "actor_id": 3704,
+            "type_id": "vehicle.audi.a2",
+            "attributes": {
+              "color": "0,39,105"
+            },
+            "transform": {
+              "x": 4140.17919921875,
+              "y": 3374.89892578125,
+              "z": 370.35260009765625,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 68.39485168457031
+            }
+          },
+          "808": {
+            "actor_id": 3705,
+            "type_id": "vehicle.carlamotors.european_hgv",
+            "attributes": {
+              "color": "28,28,28"
+            },
+            "transform": {
+              "x": 4153.43603515625,
+              "y": 3413.3603515625,
+              "z": 370.6053161621094,
+              "roll": 0.0,
+              "pitch": 0.0,
+              "yaw": 73.56958770751953
+            }
+          }
+        }
+      },
+      "image": "F_density60.png",
+      "vehicle_contrast": {
+        "objects": [
+          {
+            "logical_id": 808,
+            "distance_m": 82.84,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              537,
+              357,
+              581,
+              398
+            ],
+            "object_pixels": 902,
+            "background_pixels": 4694,
+            "object_luma": 88.626,
+            "background_luma": 100.101,
+            "object_luma_std": 8.249,
+            "weber_contrast": -0.11463,
+            "michelson_contrast": 0.0608
+          },
+          {
+            "logical_id": 807,
+            "distance_m": 42.46,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              456,
+              375,
+              507,
+              412
+            ],
+            "object_pixels": 1146,
+            "background_pixels": 6366,
+            "object_luma": 86.186,
+            "background_luma": 96.026,
+            "object_luma_std": 20.715,
+            "weber_contrast": -0.10247,
+            "michelson_contrast": 0.054
+          },
+          {
+            "logical_id": 806,
+            "distance_m": 45.78,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              794,
+              375,
+              842,
+              409
+            ],
+            "object_pixels": 1119,
+            "background_pixels": 5774,
+            "object_luma": 77.263,
+            "background_luma": 95.219,
+            "object_luma_std": 26.626,
+            "weber_contrast": -0.18858,
+            "michelson_contrast": 0.1041
+          },
+          {
+            "logical_id": 805,
+            "distance_m": 76.09,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              899,
+              372,
+              933,
+              399
+            ],
+            "object_pixels": 321,
+            "background_pixels": 3123,
+            "object_luma": 72.197,
+            "background_luma": 93.806,
+            "object_luma_std": 10.874,
+            "weber_contrast": -0.23036,
+            "michelson_contrast": 0.13017
+          },
+          {
+            "logical_id": 804,
+            "distance_m": 60.39,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              816,
+              372,
+              860,
+              403
+            ],
+            "object_pixels": 488,
+            "background_pixels": 4330,
+            "object_luma": 101.136,
+            "background_luma": 93.002,
+            "object_luma_std": 20.967,
+            "weber_contrast": 0.08746,
+            "michelson_contrast": 0.0419
+          },
+          {
+            "logical_id": 803,
+            "distance_m": 55.41,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              554,
+              378,
+              589,
+              405
+            ],
+            "object_pixels": 568,
+            "background_pixels": 2166,
+            "object_luma": 83.548,
+            "background_luma": 103.148,
+            "object_luma_std": 19.368,
+            "weber_contrast": -0.19001,
+            "michelson_contrast": 0.10498
+          },
+          {
+            "logical_id": 802,
+            "distance_m": 61.77,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              505,
+              370,
+              545,
+              403
+            ],
+            "object_pixels": 783,
+            "background_pixels": 3339,
+            "object_luma": 120.707,
+            "background_luma": 99.391,
+            "object_luma_std": 41.141,
+            "weber_contrast": 0.21447,
+            "michelson_contrast": 0.09685
+          },
+          {
+            "logical_id": 801,
+            "distance_m": 79.28,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              581,
+              379,
+              609,
+              399
+            ],
+            "object_pixels": 289,
+            "background_pixels": 1616,
+            "object_luma": 91.238,
+            "background_luma": 103.874,
+            "object_luma_std": 20.552,
+            "weber_contrast": -0.12165,
+            "michelson_contrast": 0.06477
+          },
+          {
+            "logical_id": 800,
+            "distance_m": 79.84,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              857,
+              373,
+              891,
+              398
+            ],
+            "object_pixels": 534,
+            "background_pixels": 2666,
+            "object_luma": 73.522,
+            "background_luma": 92.959,
+            "object_luma_std": 8.606,
+            "weber_contrast": -0.20909,
+            "michelson_contrast": 0.11675
+          },
+          {
+            "logical_id": 799,
+            "distance_m": 76.93,
+            "roi_kind": "semantic_depth",
+            "bbox_xyxy": [
+              623,
+              373,
+              647,
+              399
+            ],
+            "object_pixels": 406,
+            "background_pixels": 1976,
+            "object_luma": 90.151,
+            "background_luma": 103.452,
+            "object_luma_std": 17.459,
+            "weber_contrast": -0.12857,
+            "michelson_contrast": 0.0687
+          }
+        ],
+        "summary": {
+          "all": {
+            "objects": 10,
+            "mean_abs_weber": 0.15873,
+            "mean_michelson": 0.0843
+          },
+          "40-60m": {
+            "objects": 3,
+            "mean_abs_weber": 0.16035,
+            "mean_michelson": 0.08769
+          },
+          "60-75m": {
+            "objects": 2,
+            "mean_abs_weber": 0.15096,
+            "mean_michelson": 0.06938
+          },
+          "75-90m": {
+            "objects": 5,
+            "mean_abs_weber": 0.16086,
+            "mean_michelson": 0.08824
+          }
+        },
+        "michelson_ratio_vs_first": 0.51
+      }
+    }
+  ],
+  "order_control_case": {
+    "id": "A_repeat",
+    "requested_weather": {
+      "sun_altitude_angle": 45.0,
+      "sun_azimuth_angle": 0.0,
+      "fog_falloff": 0.1,
+      "rayleigh_scattering_scale": 0.0331,
+      "precipitation": 0.0,
+      "precipitation_deposits": 0.0,
+      "wetness": 0.0,
+      "wind_intensity": 0.0,
+      "cloudiness": 80.0,
+      "fog_density": 25.0,
+      "fog_distance": 10.0,
+      "scattering_intensity": 0.0,
+      "mie_scattering_scale": 0.0
+    },
+    "weather_read_back": {
+      "fog_falloff": 0.10000000149011612,
+      "precipitation": 0.0,
+      "precipitation_deposits": 0.0,
+      "rayleigh_scattering_scale": 0.03310000151395798,
+      "sun_altitude_angle": 45.0,
+      "sun_azimuth_angle": 0.0,
+      "wetness": 0.0,
+      "wind_intensity": 0.0,
+      "cloudiness": 80.0,
+      "fog_density": 25.0,
+      "fog_distance": 10.0,
+      "scattering_intensity": 0.0,
+      "mie_scattering_scale": 0.0
+    },
+    "weather_mismatch": null,
+    "world_frame": 2285,
+    "sensor_frame": 2285,
+    "frame_matched": true,
+    "image_size": [
+      1024,
+      768
+    ],
+    "settle_ticks": 120,
+    "capture_tick_offset": 2,
+    "total_ticks_from_camera_spawn": 122,
+    "renders_before_capture": 60,
+    "settle": {
+      "renders": 60,
+      "last_window_luma_range": 0.012999999999998124,
+      "stable": true
+    },
+    "settle_luma": [
+      62.721,
+      62.85,
+      62.954,
+      62.783,
+      62.834,
+      62.899,
+      62.94,
+      62.992,
+      63.04,
+      63.062,
+      63.107,
+      63.115,
+      63.153,
+      63.188,
+      63.2,
+      63.242,
+      63.268,
+      63.281,
+      63.28,
+      63.294,
+      63.328,
+      63.327,
+      63.354,
+      63.377,
+      63.385,
+      63.37,
+      63.383,
+      63.393,
+      63.405,
+      63.422,
+      63.439,
+      63.441,
+      63.436,
+      63.436,
+      63.444,
+      63.443,
+      63.467,
+      63.479,
+      63.48,
+      63.47,
+      63.481,
+      63.481,
+      63.48,
+      63.488,
+      63.511,
+      63.504,
+      63.496,
+      63.503,
+      63.509,
+      63.499,
+      63.512,
+      63.517,
+      63.53,
+      63.519,
+      63.521,
+      63.533,
+      63.522,
+      63.528,
+      63.535,
+      63.531
+    ],
+    "capture_mean_luma": 63.533,
+    "saturation": {
+      "white_ge_250": 0.0,
+      "black_le_5": 0.001125335693359375
+    },
+    "camera_attributes": {
+      "chromatic_aberration_intensity": "0.0",
+      "tint": "0.0",
+      "shoulder": "0.26",
+      "toe": "0.55",
+      "white_clip": "0.04",
+      "slope": "0.88",
+      "blur_radius": "0.0",
+      "blur_amount": "1.0",
+      "blade_count": "5",
+      "exposure_speed_down": "1.0",
+      "min_fstop": "1.2",
+      "exposure_speed_up": "3.0",
+      "exposure_max_bright": "11.0",
+      "motion_blur_min_object_screen_size": "0.1",
+      "bloom_intensity": "0.675",
+      "lens_flare_intensity": "0.1",
+      "black_clip": "0.0",
+      "motion_blur_max_distortion": "0.35",
+      "focal_distance": "1000.0",
+      "motion_blur_intensity": "0.45",
+      "temp": "6500.0",
+      "gamma": "2.2",
+      "enable_postprocess_effects": "true",
+      "iso": "100.0",
+      "shutter_speed": "200.0",
+      "exposure_compensation": "0.0",
+      "exposure_mode": "histogram",
+      "calibration_constant": "16.0",
+      "lens_y_size": "0.08",
+      "lens_x_size": "0.08",
+      "lens_kcube": "0.0",
+      "lens_k": "-1.0",
+      "lens_circle_multiplier": "0.0",
+      "fstop": "1.4",
+      "fov": "60.0",
+      "image_size_y": "768",
+      "chromatic_aberration_offset": "0.0",
+      "lens_circle_falloff": "5.0",
+      "image_size_x": "1024",
+      "sensor_tick": "0.1",
+      "ros_name": "sensor.camera.rgb",
+      "exposure_min_bright": "11.0",
+      "role_name": "front"
+    },
+    "scene": {
+      "snapshot_frame": 2285,
+      "ego": {
+        "x": 4119.53125,
+        "y": 3337.816162109375,
+        "z": 370.14593505859375,
+        "roll": 0.16796892881393433,
+        "pitch": 0.4103577435016632,
+        "yaw": 62.870201110839844
+      },
+      "camera": {
+        "x": 4120.54345703125,
+        "y": 3339.535888671875,
+        "z": 371.2605895996094,
+        "roll": 0.16796892881393433,
+        "pitch": 0.4103577435016632,
+        "yaw": 62.870201110839844
+      },
+      "actors": {
+        "799": {
+          "actor_id": 3696,
+          "type_id": "vehicle.volkswagen.t2_2021",
+          "attributes": {
+            "color": "0,33,5"
+          },
+          "transform": {
+            "x": 4145.17529296875,
+            "y": 3410.2109375,
+            "z": 370.5733642578125,
+            "roll": 0.0,
+            "pitch": 0.0,
+            "yaw": 72.87757110595703
+          }
+        },
+        "800": {
+          "actor_id": 3697,
+          "type_id": "vehicle.jeep.wrangler_rubicon",
+          "attributes": {
+            "color": "16,44,21"
+          },
+          "transform": {
+            "x": 4127.20654296875,
+            "y": 3417.27001953125,
+            "z": 370.6058044433594,
+            "roll": 0.0,
+            "pitch": 0.0,
+            "yaw": 93.99932098388672
+          }
+        },
+        "801": {
+          "actor_id": 3698,
+          "type_id": "vehicle.dodge.charger_2020",
+          "attributes": {
+            "color": "0,0,0"
+          },
+          "transform": {
+            "x": 4149.17919921875,
+            "y": 3411.33642578125,
+            "z": 370.5870361328125,
+            "roll": 0.0,
+            "pitch": 0.0,
+            "yaw": 73.16648864746094
+          }
+        },
+        "802": {
+          "actor_id": 3699,
+          "type_id": "vehicle.volkswagen.t2",
+          "attributes": {
+            "color": "73,12,12"
+          },
+          "transform": {
+            "x": 4146.953125,
+            "y": 3393.143310546875,
+            "z": 370.4759826660156,
+            "roll": 0.0,
+            "pitch": 0.0,
+            "yaw": 70.86968231201172
+          }
+        },
+        "803": {
+          "actor_id": 3700,
+          "type_id": "vehicle.seat.leon",
+          "attributes": {
+            "color": "42,61,214"
+          },
+          "transform": {
+            "x": 4141.634765625,
+            "y": 3388.615478515625,
+            "z": 370.4328918457031,
+            "roll": 0.0,
+            "pitch": 0.0,
+            "yaw": 70.09811401367188
+          }
+        },
+        "804": {
+          "actor_id": 3701,
+          "type_id": "vehicle.mini.cooper_s_2021",
+          "attributes": {
+            "color": "215,88,0"
+          },
+          "transform": {
+            "x": 4127.591796875,
+            "y": 3397.679931640625,
+            "z": 370.4772644042969,
+            "roll": 0.0,
+            "pitch": 0.0,
+            "yaw": 88.2505874633789
+          }
+        },
+        "805": {
+          "actor_id": 3702,
+          "type_id": "vehicle.jeep.wrangler_rubicon",
+          "attributes": {
+            "color": "168,0,27"
+          },
+          "transform": {
+            "x": 4123.91552734375,
+            "y": 3413.76611328125,
+            "z": 370.58746337890625,
+            "roll": 0.0,
+            "pitch": 0.0,
+            "yaw": 93.02413940429688
+          }
+        },
+        "806": {
+          "actor_id": 3703,
+          "type_id": "vehicle.nissan.micra",
+          "attributes": {
+            "color": "28,0,46"
+          },
+          "transform": {
+            "x": 4126.68310546875,
+            "y": 3383.02001953125,
+            "z": 370.35845947265625,
+            "roll": 0.0,
+            "pitch": 0.0,
+            "yaw": 85.70226287841797
+          }
+        },
+        "807": {
+          "actor_id": 3704,
+          "type_id": "vehicle.audi.a2",
+          "attributes": {
+            "color": "0,39,105"
+          },
+          "transform": {
+            "x": 4140.17919921875,
+            "y": 3374.89892578125,
+            "z": 370.35260009765625,
+            "roll": 0.0,
+            "pitch": 0.0,
+            "yaw": 68.39485168457031
+          }
+        },
+        "808": {
+          "actor_id": 3705,
+          "type_id": "vehicle.carlamotors.european_hgv",
+          "attributes": {
+            "color": "28,28,28"
+          },
+          "transform": {
+            "x": 4153.43603515625,
+            "y": 3413.3603515625,
+            "z": 370.6053161621094,
+            "roll": 0.0,
+            "pitch": 0.0,
+            "yaw": 73.56958770751953
+          }
+        }
+      }
+    }
+  },
+  "vehicle_contrast": {
+    "status": "computed",
+    "range_m": [
+      40.0,
+      90.0
+    ],
+    "objects": 10,
+    "skipped": {},
+    "roi_kinds": [
+      "semantic_depth"
+    ],
+    "luma": "Rec.601 on the 8-bit output image (display-referred, not scene radiance)"
+  },
+  "replay_summary": {
+    "frames_verified": 7,
+    "position_tolerance_m": 0.05,
+    "rotation_tolerance_deg": 0.5,
+    "actor_id_set_mismatch_frames": 0,
+    "actors_missing_in_world": 0,
+    "frames_with_unmatched_traffic_lights": 0,
+    "total_actor_spawns": 10,
+    "total_actor_destroys": 0,
+    "ego": {
+      "samples": 7,
+      "position_max_m": 0.000244140625,
+      "position_mean_m": 0.000244140625,
+      "rotation_max_deg": 3.4332275390625e-05,
+      "rotation_mean_deg": 3.4332275390625e-05,
+      "passed": true
+    },
+    "vehicle_like_actors": {
+      "samples": 70,
+      "position_max_m": 0.000244140625,
+      "position_mean_m": 2.44140625e-05,
+      "rotation_max_deg": 3.814697265625e-05,
+      "rotation_mean_deg": 1.2969970703125e-05,
+      "passed": true
+    },
+    "pedestrians": {
+      "samples": 0,
+      "position_max_m": 0.0,
+      "position_mean_m": 0.0,
+      "rotation_max_deg": 0.0,
+      "rotation_mean_deg": 0.0,
+      "passed": true
+    },
+    "passed": true,
+    "non_visible_pedestrian_exemption_enabled": false,
+    "ignored_non_visible_pedestrian_mismatches": {
+      "samples": 0,
+      "position_max_m": 0.0,
+      "position_mean_m": 0.0,
+      "rotation_max_deg": 0.0,
+      "rotation_mean_deg": 0.0,
+      "logical_ids": [],
+      "worst": []
+    },
+    "out_of_tolerance_samples": 0,
+    "worst_out_of_tolerance": []
+  },
+  "verification": {
+    "weather_read_back_ok": true,
+    "sensor_frames_matched": true,
+    "image_size_ok": true,
+    "camera_and_scene_identical_across_cases": true,
+    "scene_matches_world_state": true,
+    "world_state_replay_passed": true,
+    "camera_calibration_max_difference": 0.00020289895565410443,
+    "camera_calibration_tolerance": 0.001953125,
+    "camera_calibration_ok": true,
+    "camera_attributes_identical": true,
+    "identical_settle_timing": true,
+    "settle_stable_all_cases": true,
+    "semantic_geometry": {
+      "status": "checked",
+      "pixel_agreement": 0.997468,
+      "vehicle_iou": 0.996573,
+      "recorded_vehicle_pixels": 6695,
+      "live_vehicle_pixels": 6704,
+      "passed": true
+    },
+    "dataset_unchanged": true,
+    "order_control": {
+      "status": "checked",
+      "mean_abs_rgb_difference": 0.4579,
+      "max_abs_rgb_difference": 24,
+      "tolerance": 1.0,
+      "passed": true
+    },
+    "problems": {
+      "across_cases": {},
+      "vs_world_state": {}
+    },
+    "passed": true,
+    "failed_checks": []
+  },
+  "dataset_fingerprint": {
+    "before": {
+      "files": {
+        "actors.json": "64f73edb67332b5ae2f818d302e8e69bad5d12fe397a990efa880bf4540d6cc2",
+        "calibration.json": "82b68635663e003f2506db16fd52565e01a555b2b71f3615fc1f2c585233b85d",
+        "sequence.json": "2670fbc7aee1fe98f759ec10b312f75475492f89e20d7002a4d9b0a3a157528d",
+        "world_state/006338.json": "7d42c9de2843873a811cccd709ae00b81dec2f5c9285a707b0e4b60d9047f1cd",
+        "labels/object_3d/006338.json": "63d583c8a4d872677a8c9820d05a545f5b16a549cb6c184485397c7b072b0200",
+        "semantic/006338.npy": "75c150005aea8a616072078d2b2e33214481551139e22c0e888f16a1f5ec0177",
+        "disparity/006338.png": "9a275d8ecb4386df59342578658486ec556f974d9b1706a87fb2d671ca75a7fd"
+      },
+      "tree": {
+        "file_count": 89219,
+        "total_bytes": 40294055459,
+        "newest_mtime_ns": 1794364468521401872
+      }
+    },
+    "after": {
+      "files": {
+        "actors.json": "64f73edb67332b5ae2f818d302e8e69bad5d12fe397a990efa880bf4540d6cc2",
+        "calibration.json": "82b68635663e003f2506db16fd52565e01a555b2b71f3615fc1f2c585233b85d",
+        "sequence.json": "2670fbc7aee1fe98f759ec10b312f75475492f89e20d7002a4d9b0a3a157528d",
+        "world_state/006338.json": "7d42c9de2843873a811cccd709ae00b81dec2f5c9285a707b0e4b60d9047f1cd",
+        "labels/object_3d/006338.json": "63d583c8a4d872677a8c9820d05a545f5b16a549cb6c184485397c7b072b0200",
+        "semantic/006338.npy": "75c150005aea8a616072078d2b2e33214481551139e22c0e888f16a1f5ec0177",
+        "disparity/006338.png": "9a275d8ecb4386df59342578658486ec556f974d9b1706a87fb2d671ca75a7fd"
+      },
+      "tree": {
+        "file_count": 89219,
+        "total_bytes": 40294055459,
+        "newest_mtime_ns": 1794364468521401872
+      }
+    }
+  },
+  "finished_at": "2026-11-11 15:09:23"
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "towns": {
+    "Town01": {
+      "town": "Town01",
+      "map_name": "Town01",
+      "carla_map": "Carla/Maps/Town01",
+      "location": {
+        "x": 129.12998962402344,
+        "y": 62.03999710083008,
+        "z": 120.29999542236328
+      },
+      "rotation": {
+        "pitch": -49.99999237060547,
+        "yaw": 44.999996185302734,
+        "roll": -2.6564719064481324e-06
+      },
+      "image": {
+        "width": 1920,
+        "height": 1080,
+        "fov": 80.0,
+        "format": "png"
+      },
+      "camera_attributes": {},
+      "weather": {
+        "condition": "day_clear",
+        "parameters": {
+          "cloudiness": 5.0,
+          "precipitation": 0.0,
+          "precipitation_deposits": 0.0,
+          "wind_intensity": 0.0,
+          "sun_azimuth_angle": -1.0,
+          "sun_altitude_angle": 45.0,
+          "fog_density": 2.0,
+          "fog_distance": 0.75,
+          "fog_falloff": 0.10000000149011612,
+          "wetness": 0.0,
+          "scattering_intensity": 1.0,
+          "mie_scattering_scale": 0.029999999329447746,
+          "rayleigh_scattering_scale": 0.03310000151395798,
+          "dust_storm": 0.0
+        }
+      },
+      "warmup_ticks": 100,
+      "settle_seconds": 3.0,
+      "discard_frames": 5,
+      "stability_check": false,
+      "large_map": false,
+      "output_image": "Town01.png",
+      "output_image_abs": "/home/gpuadmin/kys/carla_dataset_generator/outputs/paper_figures/town_views_test/Town01.png",
+      "capture": {
+        "warmup_ticks_done": 100,
+        "frames_received_during_warmup": 99,
+        "stability": null,
+        "frame": 8109,
+        "sim_timestamp": 132.29336575698107,
+        "frames_received_total": 126,
+        "capture_wall_seconds": 5.86
+      },
+      "capture_mode": "interactive",
+      "captured_at": "2026-11-16T05:30:48",
+      "carla_client_version": "0.9.15",
+      "carla_server_version": "0.9.15"
+    }
+  },
+  "generator": "scripts/visualization/capture_town_views.py"
+}

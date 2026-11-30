@@ -1,0 +1,78 @@
+<routes>
+  <route id="0" town="Town12"><weathers>
+      <weather route_percentage="0" cloudiness="10.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="80.0" sun_altitude_angle="45.0" fog_density="10.0" fog_distance="85.0" fog_falloff="0.0" scattering_intensity="1.0" mie_scattering_scale="0.03"/>
+      <weather route_percentage="100" cloudiness="10.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="80.0" sun_altitude_angle="45.0" fog_density="10.0" fog_distance="85.0" fog_falloff="0.0" scattering_intensity="1.0" mie_scattering_scale="0.03"/>
+    </weathers>
+    <waypoints><position x="2444.1" y="3682.8" z="355.0"/><position x="2570.2" y="4173.1" z="359.5"/><position x="2572.5" y="4341.3" z="360.3"/><position x="2560.4" y="4415.1" z="361.1"/><position x="2504.3" y="4755.2" z="365.9"/><position x="2466.8" y="4982.8" z="368.2"/><position x="2445.9" y="5097.6" z="369.1"/><position x="2405.1" y="5906.3" z="370.3"/></waypoints><scenarios/></route>
+  <route id="1" town="Town12"><weathers>
+      <weather route_percentage="0" cloudiness="10.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="80.0" sun_altitude_angle="45.0" fog_density="10.0" fog_distance="85.0" fog_falloff="0.0" scattering_intensity="1.0" mie_scattering_scale="0.03"/>
+      <weather route_percentage="100" cloudiness="10.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="80.0" sun_altitude_angle="45.0" fog_density="10.0" fog_distance="85.0" fog_falloff="0.0" scattering_intensity="1.0" mie_scattering_scale="0.03"/>
+    </weathers>
+    <waypoints><position x="2809.7" y="4242.8" z="359.9"/><position x="2803.6" y="4373.2" z="361.3"/><position x="2790.7" y="4451.3" z="362.2"/><position x="2772.3" y="4562.6" z="363.5"/><position x="2909.6" y="4605.3" z="364.7"/><position x="2987.1" y="4618.0" z="365.2"/><position x="2981.4" y="4722.4" z="366.3"/><position x="2962.6" y="4833.4" z="367.3"/><position x="3120.8" y="4875.1" z="367.5"/><position x="3175.7" y="4884.1" z="367.4"/><position x="3203.9" y="4822.8" z="367.2"/><position x="3228.1" y="4672.4" z="366.9"/><position x="3014.1" y="4619.1" z="365.4"/><position x="3011.9" y="4555.4" z="364.6"/><position x="3036.9" y="4395.3" z="363.0"/><position x="3052.1" y="4298.0" z="362.0"/><position x="2840.9" y="4241.2" z="360.1"/></waypoints><scenarios/></route>
+  <route id="2" town="Town12"><weathers>
+      <weather route_percentage="0" cloudiness="10.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="80.0" sun_altitude_angle="45.0" fog_density="10.0" fog_distance="85.0" fog_falloff="0.0" scattering_intensity="1.0" mie_scattering_scale="0.03"/>
+      <weather route_percentage="100" cloudiness="10.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="80.0" sun_altitude_angle="45.0" fog_density="10.0" fog_distance="85.0" fog_falloff="0.0" scattering_intensity="1.0" mie_scattering_scale="0.03"/>
+    </weathers>
+    <waypoints><position x="806.4" y="4999.7" z="371.1"/><position x="968.3" y="4996.8" z="371.4"/><position x="984.1" y="5088.4" z="371.6"/><position x="983.6" y="5772.7" z="369.0"/><position x="983.7" y="5808.4" z="368.5"/><position x="1158.0" y="5824.1" z="368.7"/></waypoints><scenarios/></route>
+  <route id="3" town="Town12"><weathers>
+      <weather route_percentage="0" cloudiness="10.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="80.0" sun_altitude_angle="45.0" fog_density="10.0" fog_distance="85.0" fog_falloff="0.0" scattering_intensity="1.0" mie_scattering_scale="0.03"/>
+      <weather route_percentage="100" cloudiness="10.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="80.0" sun_altitude_angle="45.0" fog_density="10.0" fog_distance="85.0" fog_falloff="0.0" scattering_intensity="1.0" mie_scattering_scale="0.03"/>
+    </weathers>
+    <waypoints><position x="-811.1" y="6189.2" z="365.6"/><position x="-640.5" y="6239.4" z="360.1"/><position x="-600.7" y="6182.1" z="360.5"/><position x="-563.1" y="6107.8" z="361.9"/><position x="-385.3" y="6103.7" z="358.9"/><position x="-272.2" y="6103.7" z="358.3"/><position x="36.1" y="6103.7" z="358.1"/><position x="44.3" y="5927.8" z="360.5"/><position x="-252.6" y="5913.8" z="362.9"/><position x="-396.6" y="5816.8" z="368.3"/><position x="-505.9" y="5817.1" z="370.0"/><position x="-568.4" y="5946.9" z="367.4"/><position x="-510.0" y="6035.5" z="363.2"/></waypoints><scenarios/></route>
+  <route id="4" town="Town12"><weathers>
+      <weather route_percentage="0" cloudiness="10.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="80.0" sun_altitude_angle="45.0" fog_density="10.0" fog_distance="85.0" fog_falloff="0.0" scattering_intensity="1.0" mie_scattering_scale="0.03"/>
+      <weather route_percentage="100" cloudiness="10.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="80.0" sun_altitude_angle="45.0" fog_density="10.0" fog_distance="85.0" fog_falloff="0.0" scattering_intensity="1.0" mie_scattering_scale="0.03"/>
+    </weathers>
+    <waypoints><position x="298.0" y="6164.2" z="358.1"/><position x="157.1" y="6100.9" z="358.3"/><position x="147.9" y="5933.4" z="360.7"/><position x="60.2" y="5914.2" z="360.8"/><position x="82.9" y="5669.9" z="365.9"/><position x="89.6" y="5597.8" z="366.8"/><position x="204.4" y="5586.7" z="365.5"/><position x="322.2" y="5586.4" z="366.7"/><position x="252.1" y="5914.0" z="361.3"/><position x="275.0" y="6093.2" z="358.1"/></waypoints><scenarios/></route>
+  <route id="5" town="Town12">
+    <weathers>
+      <weather route_percentage="0" cloudiness="10.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="80.0" sun_altitude_angle="45.0" fog_density="10.0" fog_distance="85.0" fog_falloff="0.0" scattering_intensity="1.0" mie_scattering_scale="0.03"/>
+      <weather route_percentage="100" cloudiness="10.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="80.0" sun_altitude_angle="45.0" fog_density="10.0" fog_distance="85.0" fog_falloff="0.0" scattering_intensity="1.0" mie_scattering_scale="0.03"/>
+    </weathers>
+    <waypoints>
+      <position x="-2476.4" y="4137.2" z="363.7"/>
+      <position x="-2231.9" y="3622.6" z="351.1"/>
+      <position x="-312.1" y="3100.9" z="361.7"/>
+      <position x="2538.3" y="3113.8" z="357.7"/>
+      <position x="3974.3" y="3174.7" z="369.9"/>
+      <position x="4099.6" y="3995.2" z="369.3"/>
+    </waypoints>
+    <scenarios/>
+  </route>
+  <route id="6" town="Town12">
+    <weathers>
+      <weather route_percentage="0" cloudiness="10.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="80.0" sun_altitude_angle="45.0" fog_density="10.0" fog_distance="85.0" fog_falloff="0.0" scattering_intensity="1.0" mie_scattering_scale="0.03"/>
+      <weather route_percentage="100" cloudiness="10.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="80.0" sun_altitude_angle="45.0" fog_density="10.0" fog_distance="85.0" fog_falloff="0.0" scattering_intensity="1.0" mie_scattering_scale="0.03"/>
+    </weathers>
+    <waypoints>
+      <position x="1386.6" y="4999.0" z="370.8"/>
+      <position x="1474.1" y="4368.8" z="365.4"/>
+      <position x="1932.4" y="4681.8" z="363.4"/>
+      <position x="1797.0" y="4991.5" z="367.0"/>
+      <position x="2263.9" y="5221.4" z="368.8"/>
+    </waypoints>
+    <scenarios/>
+  </route>
+  <route id="7" town="Town12">
+    <weathers>
+      <weather route_percentage="0" cloudiness="10.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="80.0" sun_altitude_angle="45.0" fog_density="10.0" fog_distance="85.0" fog_falloff="0.0" scattering_intensity="1.0" mie_scattering_scale="0.03"/>
+      <weather route_percentage="100" cloudiness="10.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="80.0" sun_altitude_angle="45.0" fog_density="10.0" fog_distance="85.0" fog_falloff="0.0" scattering_intensity="1.0" mie_scattering_scale="0.03"/>
+    </weathers>
+    <waypoints>
+      <position x="957.2" y="3581.8" z="370.7"/>
+      <position x="1113.6" y="3915.9" z="367.3"/>
+      <position x="1284.9" y="3995.8" z="364.1"/>
+      <position x="1651.7" y="4045.4" z="359.5"/>
+      <position x="1730.4" y="3907.6" z="357.4"/>
+      <position x="2026.6" y="3950.3" z="357.1"/>
+      <position x="1926.4" y="4324.4" z="360.7"/>
+      <position x="1324.0" y="4227.0" z="363.8"/>
+      <position x="1145.2" y="4084.1" z="366.0"/>
+      <position x="1209.4" y="4094.5" z="364.9"/>
+      <position x="1260.1" y="4275.6" z="364.5"/>
+      <position x="838.4" y="4200.8" z="369.2"/>
+      <position x="857.1" y="4084.1" z="369.8"/>
+    </waypoints>
+    <scenarios/>
+  </route>
+</routes>
